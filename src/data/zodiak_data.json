@@ -1,0 +1,1273 @@
+{
+  "metadata": {
+    "tajuk": "Pangkalan Data Zodiak (Cina, Barat & 12 Hibrid/Cusp)",
+    "bahasa": "Bahasa Melayu",
+    "nota": "Disediakan untuk rujukan refleksi diri, budaya dan bacaan luar talian. Tidak menggunakan API luaran."
+  },
+  "zodiak_cina": [
+    {
+      "id": "cina_tikus",
+      "nama": "Tikus",
+      "simbol": "Tikus",
+      "elemen": "Air",
+      "tahun_berkaitan": "1924, 1936, 1948, 1960, 1972, 1984, 1996, 2008, 2020, 2032",
+      "julat_tarikh": "Kitaran Tahun Baru Cina (Tikus)",
+      "personaliti_diri": {
+        "teras": "Cerdik, pantas membaca peluang dan bijak mengurus sumber. Sangat peka terhadap perubahan persekitaran.",
+        "kekuatan": "Pintar, berinisiatif, cepat menyesuaikan diri, setia kepada keluarga rapat dan pandai berjimat.",
+        "kelemahan": "Kadangkala terlalu berkira, mudah bimbang tentang masa depan dan cenderung menyimpan rasa."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Naga, Monyet, Lembu",
+        "gaya_percintaan": "Romantis secara halus, penyayang dan suka memastikan pasangan rasa selamat dari segi emosi serta kewangan.",
+        "keserasian_intim": "Penuh perhatian, peka kepada isyarat pasangan dan suka membina keintiman melalui perbualan hangat sebelum ke fasa fizikal. Paling selesa bersama pasangan yang menghargai kelembutan dan keterbukaan."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Kewangan, perniagaan, pemasaran, penulisan, teknologi maklumat dan rundingan.",
+        "gaya_bekerja": "Pantas, strategik, cekap menyelesaikan masalah dan gemar ruang untuk berfikir sendiri."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Mudah menyerap maklumat melalui kajian kes, nota ringkas dan perbincangan pantas.",
+        "jurusan_sesuai": "Perakaunan, ekonomi, komunikasi, sains komputer, pengurusan perniagaan."
+      },
+      "sosial": "Ramah, pintar berjenaka dan mudah membina rangkaian kenalan yang luas walaupun hanya segelintir yang benar-benar dipercayai.",
+      "kawan": "Naga, Monyet, Lembu — rakan yang saling menguatkan strategi dan kesetiaan.",
+      "musuh": "Kuda (dan berhati-hati dengan Arnab). Elakkan konflik dengan memberi ruang emosi serta komunikasi jelas tentang batasan.",
+      "warna_sesuai": [
+        { "nama": "Biru Laut", "hex": "#2563EB" },
+        { "nama": "Emas Lembut", "hex": "#D4AF37" },
+        { "nama": "Hijau Zamrud", "hex": "#10B981" }
+      ]
+    },
+    {
+      "id": "cina_lembu",
+      "nama": "Lembu",
+      "simbol": "Lembu",
+      "elemen": "Tanah",
+      "tahun_berkaitan": "1925, 1937, 1949, 1961, 1973, 1985, 1997, 2009, 2021, 2033",
+      "julat_tarikh": "Kitaran Tahun Baru Cina (Lembu)",
+      "personaliti_diri": {
+        "teras": "Stabil, tekun dan berpegang teguh kepada janji. Menghargai kesabaran serta kejujuran dalam setiap tindakan.",
+        "kekuatan": "Rajin, boleh diharapkan, jujur, sabar menghadapi tekanan dan matang membuat pertimbangan.",
+        "kelemahan": "Agak keras kepala, lambat menerima perubahan mendadak dan sukar meluahkan emosi secara spontan."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Tikus, Ular, Ayam",
+        "gaya_percintaan": "Setia, melindungi dan menunjukkan kasih sayang melalui perbuatan nyata serta konsistensi jangka panjang.",
+        "keserasian_intim": "Tenang, mendalam dan penuh rasa hormat. Tidak terburu-buru, malah mengutamakan kepercayaan emosi agar hubungan intim terasa selamat, selesa dan memuaskan kedua-dua pihak."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Kejuruteraan, perbankan, perubatan, pertanian moden, hartanah dan pentadbiran.",
+        "gaya_bekerja": "Sistematik, berdisiplin dan tidak mudah berputus asa sehingga tugasan selesai sempurna."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Berjadual, suka mengulang kaji langkah demi langkah dan memahami asas teori dengan kukuh.",
+        "jurusan_sesuai": "Kejuruteraan awam, undang-undang, perubatan, perakaunan, pengurusan operasi."
+      },
+      "sosial": "Tenang dan kurang suka drama; lebih menghargai kumpulan kecil yang ikhlas serta berkualiti.",
+      "kawan": "Ular, Ayam, Tikus — sahabat yang menghargai kesetiaan dan kejujuran.",
+      "musuh": "Kambing (dan kadangkala Naga atau Kuda). Kurangkan geseran dengan mendengar sudut pandang fleksibel tanpa memaksa cara sendiri.",
+      "warna_sesuai": [
+        { "nama": "Putih Gading", "hex": "#F1F5F9" },
+        { "nama": "Kuning Air", "hex": "#EAB308" },
+        { "nama": "Hijau Lumut", "hex": "#4D7C0F" }
+      ]
+    },
+    {
+      "id": "cina_harimau",
+      "nama": "Harimau",
+      "simbol": "Harimau",
+      "elemen": "Kayu",
+      "tahun_berkaitan": "1926, 1938, 1950, 1962, 1974, 1986, 1998, 2010, 2022, 2034",
+      "julat_tarikh": "Kitaran Tahun Baru Cina (Harimau)",
+      "personaliti_diri": {
+        "teras": "Berani, berkarisma dan tidak gentar mencuba laluan baharu. Mempunyai jiwa pemimpin yang melindungi orang tersayang.",
+        "kekuatan": "Penuh semangat, jujur, murah hati, berani mempertahankan kebenaran dan berdaya saing tinggi.",
+        "kelemahan": "Cepat bertindak mengikut emosi, mudah bosan dengan rutin dan kadangkala kurang sabar."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Kuda, Anjing, Khinzir",
+        "gaya_percintaan": "Berapi-api, ekspresif dan suka memberi kejutan yang membuat pasangan rasa dihargai serta istimewa.",
+        "keserasian_intim": "Penuh keyakinan, hangat dan spontan. Menghargai pasangan yang responsif, menghormati kebebasan diri serta berani menzahirkan kemesraan secara jujur."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Keusahawanan, kepimpinan korporat, hiburan, sukan, undang-undang dan pemasaran kreatif.",
+        "gaya_bekerja": "Pantas membuat keputusan, berorientasikan sasaran besar dan cemerlang ketika menerajui projek."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Aktif melalui projek praktikal, pembentangan dan cabaran persaingan sihat.",
+        "jurusan_sesuai": "Keusahawanan, sains sukan, media, perhubungan awam, seni persembahan."
+      },
+      "sosial": "Menyerlah secara semula jadi, berterus terang dan suka menjadi penggerak semangat dalam kumpulan.",
+      "kawan": "Kuda, Anjing, Khinzir — rakan sehaluan yang menghormati keberanian.",
+      "musuh": "Monyet (dan berhati-hati dengan Ular). Urus konflik dengan bertenang seketika sebelum memberi reaksi supaya tidak menyinggung.",
+      "warna_sesuai": [
+        { "nama": "Biru Kobalt", "hex": "#1D4ED8" },
+        { "nama": "Oren Hangat", "hex": "#F97316" },
+        { "nama": "Kelabu Perak", "hex": "#94A3B8" }
+      ]
+    },
+    {
+      "id": "cina_arnab",
+      "nama": "Arnab",
+      "simbol": "Arnab",
+      "elemen": "Kayu",
+      "tahun_berkaitan": "1927, 1939, 1951, 1963, 1975, 1987, 1999, 2011, 2023, 2035",
+      "julat_tarikh": "Kitaran Tahun Baru Cina (Arnab)",
+      "personaliti_diri": {
+        "teras": "Lembut, berdiplomasi dan menghargai keamanan. Peka terhadap cita rasa seni serta suasana persekitaran.",
+        "kekuatan": "Penyayang, sopan, berhati-hati, pandai menenangkan suasana dan memiliki cita rasa estetika yang tinggi.",
+        "kelemahan": "Mudah terasa hati, cenderung mengelak konfrontasi terus dan kadangkala sukar membuat keputusan tegas."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Kambing, Khinzir, Anjing",
+        "gaya_percintaan": "Romantis, lembut dan penuh perhatian kecil yang menghangatkan hati pasangan setiap hari.",
+        "keserasian_intim": "Mengutamakan kelembutan, sentuhan penuh kasih dan suasana yang tenang serta selesa. Keintiman berkembang subur apabila wujud rasa dihormati tanpa sebarang paksaan."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Reka bentuk, pendidikan, kesihatan mental, diplomasi, sastera, fesyen dan khidmat pelanggan.",
+        "gaya_bekerja": "Harmoni, teliti dan sangat berkesan dalam persekitaran kolaboratif yang saling menghormati."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Lebih mudah fokus di ruang yang senyap, kemas dan menggunakan visual estetik.",
+        "jurusan_sesuai": "Psikologi, seni bina dalaman, pendidikan awal, bahasa dan kesusasteraan, seni grafik."
+      },
+      "sosial": "Pendengar yang baik, disenangi ramai kerana budi bahasa dan sering menjadi pendamai dalam kumpulan.",
+      "kawan": "Kambing, Khinzir, Anjing — sahabat yang memahami jiwa sensitif.",
+      "musuh": "Ayam (dan berhati-hati dengan Tikus). Elakkan perdebatan keras; nyatakan keperluan diri dengan tenang dan berlapik.",
+      "warna_sesuai": [
+        { "nama": "Merah Jambu", "hex": "#F472B6" },
+        { "nama": "Ungu Lavender", "hex": "#A78BFA" },
+        { "nama": "Biru Lembut", "hex": "#60A5FA" }
+      ]
+    },
+    {
+      "id": "cina_naga",
+      "nama": "Naga",
+      "simbol": "Naga",
+      "elemen": "Tanah",
+      "tahun_berkaitan": "1928, 1940, 1952, 1964, 1976, 1988, 2000, 2012, 2024",
+      "julat_tarikh": "Kitaran Tahun Baru Cina (Naga)",
+      "personaliti_diri": {
+        "teras": "Berwibawa, berwawasan jauh dan bercita-cita tinggi. Memancarkan tenaga keyakinan yang menginspirasikan orang lain.",
+        "kekuatan": "Berani, pintar, berkarisma, murah hati dan tidak takut memikul tanggungjawab besar.",
+        "kelemahan": "Kadangkala terlalu bangga diri, kurang sabar terhadap perkara remeh dan mudah menuntut kesempurnaan."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Tikus, Monyet, Ayam",
+        "gaya_percintaan": "Setia dan berbangga dengan pasangan; suka merancang masa depan gah bersama insan yang sehaluan.",
+        "keserasian_intim": "Kuat, penuh keyakinan dan gemar mengambil peranan utama sambil menghargai kekaguman tulus daripada pasangan. Hubungan menjadi sangat mendalam apabila ada keserasian mental."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Pengurusan eksekutif, politik, teknologi, kejuruteraan, kewangan dan perniagaan global.",
+        "gaya_bekerja": "Berpandangan jauh, inovatif dan menyukai cabaran berskala besar."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Mudah faham apabila melihat gambaran besar serta diberi kebebasan meneroka idea baharu.",
+        "jurusan_sesuai": "Pengurusan strategik, sains penerbangan, seni bina, kecerdasan buatan, perhubungan antarabangsa."
+      },
+      "sosial": "Karisma semula jadi yang mudah menarik perhatian; gemar dikelilingi rakan yang berambisi positif.",
+      "kawan": "Tikus, Monyet, Ayam — pasangan pasukan yang saling mengangkat kejayaan.",
+      "musuh": "Anjing (dan berhati-hati dengan Lembu). Kurangkan ego dalam perbincangan dan beri ruang orang lain turut bersinar.",
+      "warna_sesuai": [
+        { "nama": "Emas Diraja", "hex": "#EAB308" },
+        { "nama": "Perak Cerah", "hex": "#CBD5E1" },
+        { "nama": "Putih Suci", "hex": "#F8FAFC" }
+      ]
+    },
+    {
+      "id": "cina_ular",
+      "nama": "Ular",
+      "simbol": "Ular",
+      "elemen": "Api",
+      "tahun_berkaitan": "1929, 1941, 1953, 1965, 1977, 1989, 2001, 2013, 2025",
+      "julat_tarikh": "Kitaran Tahun Baru Cina (Ular)",
+      "personaliti_diri": {
+        "teras": "Bijaksana, tenang di luar dan penuh strategi di dalam. Memiliki intuisi yang tajam dalam menilai manusia.",
+        "kekuatan": "Pintar, berkelas, berdisiplin, sabar menunggu masa tepat dan sangat fokus pada matlamat.",
+        "kelemahan": "Cenderung berahsia, mudah curiga dan sukar memaafkan pengkhianatan."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Lembu, Ayam, Monyet",
+        "gaya_percintaan": "Mendalam, eksklusif dan sangat setia apabila sudah membuka hati sepenuhnya.",
+        "keserasian_intim": "Penuh daya tarikan, tenang dan sangat peka kepada kehangatan deria. Mengutamakan suasana privasi, kepercayaan tinggi dan hubungan emosi yang erat."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Penyelidikan, pelaburan, perubatan pakar, psikologi, analitik data dan seni halus.",
+        "gaya_bekerja": "Rapi, bebas gangguan dan membuat keputusan berdasarkan pemerhatian teliti."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Berfikiran mendalam, gemar membaca sumber primer dan membuat analisis kendiri.",
+        "jurusan_sesuai": "Sains data, farmasi, penyelidikan biologi, psikologi, ekonomi."
+      },
+      "sosial": "Berbudi bahasa tetapi selektif; lebih memilih hubungan berkualiti tinggi daripada sekadar ramai kenalan.",
+      "kawan": "Lembu, Ayam, Naga — sahabat yang menghargai kebijaksanaan dan privasi.",
+      "musuh": "Khinzir (dan berhati-hati dengan Harimau). Elakkan syak wasangka berlebihan dengan bertanya terus secara tenang.",
+      "warna_sesuai": [
+        { "nama": "Hitam Elegan", "hex": "#1E293B" },
+        { "nama": "Merah Marun", "hex": "#9F1239" },
+        { "nama": "Kuning Lembut", "hex": "#FACC15" }
+      ]
+    },
+    {
+      "id": "cina_kuda",
+      "nama": "Kuda",
+      "simbol": "Kuda",
+      "elemen": "Api",
+      "tahun_berkaitan": "1930, 1942, 1954, 1966, 1978, 1990, 2002, 2014, 2026",
+      "julat_tarikh": "Kitaran Tahun Baru Cina (Kuda)",
+      "personaliti_diri": {
+        "teras": "Cergas, pencinta kebebasan dan penuh tenaga positif. Suka meneroka tempat baharu serta bertemu pelbagai lapisan masyarakat.",
+        "kekuatan": "Berani, ramah, optimistik, cepat belajar dan berdikari.",
+        "kelemahan": "Kurang sabar dengan sekatan, mudah hilang tumpuan apabila bosan dan kadangkala terburu-buru."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Harimau, Kambing, Anjing",
+        "gaya_percintaan": "Riang, spontan dan gemar berkongsi pengembaraan serta pengalaman baharu bersama pasangan.",
+        "keserasian_intim": "Ceria, bertenaga dan menghargai kebebasan berekspresi. Keintiman kekal segar apabila pasangan turut bersikap terbuka, suka meneroka dan menjaga komunikasi jujur."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Pelancongan, kewartawanan, jualan, pengurusan acara, sukan dan keusahawanan digital.",
+        "gaya_bekerja": "Dinamik, pantas dan paling menyerlah apabila tidak terkongkong di satu meja sahaja."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Mudah menyerap ilmu melalui aktiviti lapangan, kerja berkumpulan dan projek pelbagai.",
+        "jurusan_sesuai": "Pelancongan, komunikasi massa, pemasaran, pendidikan jasmani, pengurusan acara."
+      },
+      "sosial": "Ceria, mudah mencairkan suasana dan sentiasa membawa semangat tinggi dalam perjumpaan.",
+      "kawan": "Harimau, Kambing, Anjing — rakan yang menghormati semangat bebas.",
+      "musuh": "Tikus (dan berhati-hati dengan Lembu). Perlahankan tempo ketika berbincang supaya kedua-dua pihak rasa didengari.",
+      "warna_sesuai": [
+        { "nama": "Kuning Cerah", "hex": "#EAB308" },
+        { "nama": "Hijau Segar", "hex": "#22C55E" },
+        { "nama": "Merah Bata", "hex": "#DC2626" }
+      ]
+    },
+    {
+      "id": "cina_kambing",
+      "nama": "Kambing",
+      "simbol": "Kambing",
+      "elemen": "Tanah",
+      "tahun_berkaitan": "1931, 1943, 1955, 1967, 1979, 1991, 2003, 2015, 2027",
+      "julat_tarikh": "Kitaran Tahun Baru Cina (Kambing)",
+      "personaliti_diri": {
+        "teras": "Lemah lembut, kreatif dan penuh empati. Suka menciptakan persekitaran yang tenang, indah dan harmoni.",
+        "kekuatan": "Penyayang, berimaginasi tinggi, setia, pemaaf dan menghargai seni serta keluarga.",
+        "kelemahan": "Mudah ragu-ragu, terlalu memikirkan perasaan orang lain dan agak pesimis ketika tertekan."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Arnab, Kuda, Khinzir",
+        "gaya_percintaan": "Penuh kasih sayang, lembut dan sangat menghargai kepastian emosi serta kesetiaan.",
+        "keserasian_intim": "Romantis, penyayang dan penuh kelembutan. Menghargai pasangan yang sabar, memahami mood serta mengutamakan keintiman emosi sebelum fizikal."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Seni kreatif, muzik, kulinari, kerja kebajikan, kejururawatan dan reka bentuk produk.",
+        "gaya_bekerja": "Penuh rasa tanggungjawab dalam pasukan yang mesra dan kurang konflik."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Kreatif dan visual; suka menghubungkan teori dengan contoh kehidupan sebenar.",
+        "jurusan_sesuai": "Seni lukis, seni kulinari, kaunseling, sastera, sains kejururawatan."
+      },
+      "sosial": "Berhati mulia, tidak suka menonjol tetapi menjadi tonggak emosi yang amat dihargai sahabat.",
+      "kawan": "Arnab, Khinzir, Kuda — rakan yang memberi sokongan dan ketenangan.",
+      "musuh": "Lembu (dan berhati-hati dengan Tikus). Atasi perbezaan dengan rundingan lembut dan pembahagian peranan jelas.",
+      "warna_sesuai": [
+        { "nama": "Coklat Lembut", "hex": "#A16207" },
+        { "nama": "Merah Lembut", "hex": "#EF4444" },
+        { "nama": "Ungu Plum", "hex": "#9333EA" }
+      ]
+    },
+    {
+      "id": "cina_monyet",
+      "nama": "Monyet",
+      "simbol": "Monyet",
+      "elemen": "Logam",
+      "tahun_berkaitan": "1932, 1944, 1956, 1968, 1980, 1992, 2004, 2016, 2028",
+      "julat_tarikh": "Kitaran Tahun Baru Cina (Monyet)",
+      "personaliti_diri": {
+        "teras": "Pantas berfikir, kreatif dan gemar menyelesaikan teka-teki kehidupan. Sangat versatil dalam pelbagai situasi.",
+        "kekuatan": "Pintar, berdaya cipta, kelakar, berkarisma dan pantas menguasai kemahiran baharu.",
+        "kelemahan": "Mudah hilang minat pada rutin, kadangkala terlalu banyak idea sekaligus dan suka mengusik tanpa sengaja."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Tikus, Naga, Ular",
+        "gaya_percintaan": "Menyeronokkan, penuh gurauan dan mengutamakan keserasian intelektual serta kreativiti bersama.",
+        "keserasian_intim": "Ceria, kreatif dan suka menjaga kehangatan supaya tidak menjadi rutin yang hambar. Komunikasi terbuka dan rasa humor menjadikan hubungan intim kekal akrab."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Teknologi, media sosial, rundingan, inovasi produk, kewangan dan hiburan.",
+        "gaya_bekerja": "Fleksibel, pantas mengesan kelemahan sistem dan cemerlang mencipta penyelesaian luar kotak."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Interaktif, suka eksperimen, kuiz pantas dan perdebatan membina.",
+        "jurusan_sesuai": "Kejuruteraan perisian, komunikasi digital, reka bentuk permainan, perniagaan antarabangsa."
+      },
+      "sosial": "Menghidupkan suasana dan mudah berkawan dengan siapa sahaja kerana sifat ramah dan humor.",
+      "kawan": "Tikus, Naga, Ular — sahabat yang sehaluan dari segi fikiran dan visi.",
+      "musuh": "Harimau (dan berhati-hati dengan Khinzir). Kurangkan sindiran dan hormati batas kepekaan orang lain.",
+      "warna_sesuai": [
+        { "nama": "Putih Mutiara", "hex": "#F1F5F9" },
+        { "nama": "Biru Cerah", "hex": "#3B82F6" },
+        { "nama": "Emas Pasir", "hex": "#D97706" }
+      ]
+    },
+    {
+      "id": "cina_ayam",
+      "nama": "Ayam",
+      "simbol": "Ayam",
+      "elemen": "Logam",
+      "tahun_berkaitan": "1933, 1945, 1957, 1969, 1981, 1993, 2005, 2017, 2029",
+      "julat_tarikh": "Kitaran Tahun Baru Cina (Ayam)",
+      "personaliti_diri": {
+        "teras": "Teliti, menepati masa dan berani menyatakan pandangan. Suka segala sesuatu tersusun rapi dan kemas.",
+        "kekuatan": "Berdisiplin, jujur, rajin, berkeyakinan dan mempunyai pemerhatian yang sangat tajam.",
+        "kelemahan": "Kadangkala terlalu kritikal terhadap kesilapan kecil dan agak degil mempertahankan hujah."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Lembu, Ular, Naga",
+        "gaya_percintaan": "Terus terang, setia dan sangat berusaha menjaga penampilan serta kualiti masa bersama pasangan.",
+        "keserasian_intim": "Jelas, bersemangat dan menghargai keharmonian serta kebersihan suasana. Paling bahagia bersama pasangan yang saling memberi pujian tulus dan menghormati usaha masing-masing."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Audit, perakaunan, kesihatan, pengurusan kualiti, fesyen, media dan tentera/beruniform.",
+        "gaya_bekerja": "Tersusun, pantas bertindak dan mengutamakan standard kualiti tinggi."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Teratur dengan senarai semak, nota berstruktur dan latihan berulang.",
+        "jurusan_sesuai": "Perakaunan, kewangan, farmasi, pengurusan kualiti, reka fesyen."
+      },
+      "sosial": "Berterus terang dan suka memberi nasihat berguna; rakan menghormati ketegasan serta kejujurannya.",
+      "kawan": "Lembu, Ular, Naga — sahabat yang menghargai disiplin dan integriti.",
+      "musuh": "Arnab (dan berhati-hati dengan Anjing). Lembutkan nada kritikan dan pilih masa sesuai untuk menegur.",
+      "warna_sesuai": [
+        { "nama": "Emas Hangat", "hex": "#CA8A04" },
+        { "nama": "Coklat Koko", "hex": "#78350F" },
+        { "nama": "Kuning Lembut", "hex": "#FDE047" }
+      ]
+    },
+    {
+      "id": "cina_anjing",
+      "nama": "Anjing",
+      "simbol": "Anjing",
+      "elemen": "Tanah",
+      "tahun_berkaitan": "1934, 1946, 1958, 1970, 1982, 1994, 2006, 2018, 2030",
+      "julat_tarikh": "Kitaran Tahun Baru Cina (Anjing)",
+      "personaliti_diri": {
+        "teras": "Setia, jujur dan mempunyai rasa keadilan yang tinggi. Sanggup berkorban demi keluarga dan rakan sejati.",
+        "kekuatan": "Boleh dipercayai, bertanggungjawab, penyayang, jujur dan berani mempertahankan hak yang benar.",
+        "kelemahan": "Mudah cemas, agak sukar mempercayai orang baharu dan kadangkala terlalu keras menilai diri sendiri."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Harimau, Kuda, Arnab",
+        "gaya_percintaan": "Sangat setia, menjaga kestabilan dan mengutamakan kejujuran sebagai tiang utama hubungan.",
+        "keserasian_intim": "Ikhlas, melindungi dan penuh rasa tanggungjawab. Keintiman terasa paling bermakna apabila wujud kepercayaan penuh dan komitmen emosi yang kukuh."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Undang-undang, pendidikan, kerja sosial, keselamatan, perubatan dan sumber manusia.",
+        "gaya_bekerja": "Amanah, konsisten dan mengutamakan prinsip etika dalam setiap keputusan."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Mudah faham apabila mengetahui nilai serta manfaat ilmu tersebut kepada masyarakat.",
+        "jurusan_sesuai": "Undang-undang, pendidikan, kerja sosial, sains politik, kesihatan awam."
+      },
+      "sosial": "Sahabat yang sentiasa ada ketika susah; tidak gemar hipokrasi dan mengutamakan hubungan jujur.",
+      "kawan": "Harimau, Kuda, Arnab — lingkaran sahabat yang hangat dan setia.",
+      "musuh": "Naga (dan berhati-hati dengan Ayam). Belajar menerima perbezaan gaya kerja tanpa menghakimi niat.",
+      "warna_sesuai": [
+        { "nama": "Merah Karamel", "hex": "#B91C1C" },
+        { "nama": "Hijau Sage", "hex": "#6EE7B7" },
+        { "nama": "Ungu Lembut", "hex": "#C4B5FD" }
+      ]
+    },
+    {
+      "id": "cina_khinzir",
+      "nama": "Khinzir",
+      "simbol": "Khinzir",
+      "elemen": "Air",
+      "tahun_berkaitan": "1935, 1947, 1959, 1971, 1983, 1995, 2007, 2019, 2031",
+      "julat_tarikh": "Kitaran Tahun Baru Cina (Khinzir)",
+      "personaliti_diri": {
+        "teras": "Ikhlas, pemurah dan gemar ketenangan hidup. Berhati lembut serta menghargai keselesaan bersama orang tersayang.",
+        "kekuatan": "Jujur, pemaaf, sabar, murah hati dan rajin apabila sudah menetapkan matlamat.",
+        "kelemahan": "Kadangkala terlalu mudah mempercayai orang lain, sukar menolak permintaan dan lambat bertindak ketika tertekan."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Arnab, Kambing, Harimau",
+        "gaya_percintaan": "Manja, tulus dan suka memanjakan pasangan dengan masa berkualiti serta hidangan istimewa.",
+        "keserasian_intim": "Hangat, murah memberi kasih dan sangat menghargai kedekatan fizikal yang lembut serta santai. Paling harmoni apabila pasangan turut ikhlas dan tidak mengambil kesempatan."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Hospitaliti, kulinari, kesihatan, kebajikan, kewangan stabil dan perniagaan keluarga.",
+        "gaya_bekerja": "Tekun, tidak berkira dan mencipta suasana kerja yang menyenangkan rakan sepasukan."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Belajar dengan tenang mengikut rentak sendiri serta suka suasana sokongan rakan sebaya.",
+        "jurusan_sesuai": "Pengurusan hotel, pemakanan, psikologi, pengajian Islam/budaya, perakaunan."
+      },
+      "sosial": "Ramah, senang didekati dan sering menjadi penganjur majlis makan atau perjumpaan santai.",
+      "kawan": "Arnab, Kambing, Harimau — sahabat yang menjaga keikhlasan hati.",
+      "musuh": "Ular (dan berhati-hati dengan Monyet). Tetapkan sempadan sihat agar kebaikan diri tidak disalahgunakan.",
+      "warna_sesuai": [
+        { "nama": "Kuning Madu", "hex": "#F59E0B" },
+        { "nama": "Kelabu Lembut", "hex": "#64748B" },
+        { "nama": "Coklat Hangat", "hex": "#92400E" }
+      ]
+    }
+  ],
+  "zodiak_barat": [
+    {
+      "id": "aries",
+      "nama": "Aries",
+      "simbol": "Biri-biri Jantan",
+      "elemen": "Api",
+      "julat_tarikh": "21 Mac – 19 April",
+      "personaliti_diri": {
+        "teras": "Peneraju semula jadi yang berani, pantas dan penuh tenaga permulaan. Sentiasa bersedia menyahut cabaran baharu.",
+        "kekuatan": "Berani, jujur, optimistik, bersemangat tinggi dan tidak takut membuat langkah pertama.",
+        "kelemahan": "Kurang sabar, mudah bertindak terburu-buru dan kadangkala cepat naik angin walaupun cepat reda."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Leo, Sagittarius, Gemini, Aquarius",
+        "gaya_percintaan": "Terus terang, bersemangat dan suka menunjukkan perasaan tanpa berdolak-dalih.",
+        "keserasian_intim": "Hangat, spontan dan penuh tenaga. Menghargai pasangan yang berkeyakinan, berani membalas keghairahan dan tidak membiarkan hubungan menjadi terlalu pasif."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Keusahawanan, kepimpinan projek, sukan, pemasaran, kecemasan dan pengurusan acara.",
+        "gaya_bekerja": "Pantas, tegas dan gemar diberi kebebasan memimpin inisiatif baharu."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Mudah menyerap melalui latihan terus, cabaran masa singkat dan perbincangan aktif.",
+        "jurusan_sesuai": "Pengurusan perniagaan, sains sukan, kejuruteraan, komunikasi, ketenteraan."
+      },
+      "sosial": "Energetik, jujur dan sering menjadi pencetus idea aktiviti dalam kalangan rakan.",
+      "kawan": "Leo, Sagittarius, Aquarius — rakan yang memahami rentak pantas dan cita-cita besar.",
+      "musuh": "Cancer dan Capricorn (kadangkala Libra). Berlatih mendengar dahulu sebelum bertindak agar tidak kelihatan terlalu mendesak.",
+      "warna_sesuai": [
+        { "nama": "Merah Menyala", "hex": "#EF4444" },
+        { "nama": "Oren Karamel", "hex": "#F97316" },
+        { "nama": "Putih Bersih", "hex": "#F8FAFC" }
+      ]
+    },
+    {
+      "id": "taurus",
+      "nama": "Taurus",
+      "simbol": "Lembu Jantan",
+      "elemen": "Tanah",
+      "julat_tarikh": "20 April – 20 Mei",
+      "personaliti_diri": {
+        "teras": "Tenang, praktikal dan pencinta kestabilan serta kualiti hidup. Sangat teguh apabila sudah membuat keputusan.",
+        "kekuatan": "Boleh diharapkan, sabar, setia, bijak mengurus kewangan dan berjiwa seni.",
+        "kelemahan": "Keras kepala, lambat berubah dan kadangkala terlalu mementingkan zon selesa."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Virgo, Capricorn, Cancer, Pisces",
+        "gaya_percintaan": "Konsisten, romantis melalui sentuhan serta hadiah bermakna, dan sangat menjaga kesetiaan.",
+        "keserasian_intim": "Sangat menghargai deria — suasana selesa, haruman, kelembutan dan ritma yang tidak tergesa-gesa. Memberi kesetiaan tinggi serta keintiman yang mendalam."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Kewangan, perbankan, kulinari, hartanah, reka bentuk dalaman dan pengurusan aset.",
+        "gaya_bekerja": "Konsisten, teliti dan mengutamakan hasil kukuh yang tahan lama."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Berjadual, praktikal dan suka nota fizikal atau contoh nyata.",
+        "jurusan_sesuai": "Ekonomi, kewangan, seni kulinari, seni bina, pertanian moden."
+      },
+      "sosial": "Tenang, pemurah menjamu rakan dan lebih mengutamakan persahabatan jangka panjang.",
+      "kawan": "Virgo, Capricorn, Cancer — sahabat yang menghargai keselesaan dan kejujuran.",
+      "musuh": "Leo dan Aquarius. Elakkan pertelingkahan ego dengan membuka ruang kompromi kecil.",
+      "warna_sesuai": [
+        { "nama": "Hijau Sage", "hex": "#6EE7B7" },
+        { "nama": "Coklat Tanah", "hex": "#92400E" },
+        { "nama": "Merah Jambu Lembut", "hex": "#F9A8D4" }
+      ]
+    },
+    {
+      "id": "gemini",
+      "nama": "Gemini",
+      "simbol": "Kembar",
+      "elemen": "Angin",
+      "julat_tarikh": "21 Mei – 20 Jun",
+      "personaliti_diri": {
+        "teras": "Pantas berfikir, ingin tahu dan petah berkomunikasi. Gemar belajar perkara baharu serta bertukar pandangan.",
+        "kekuatan": "Pintar, versatil, ramah, humoris dan cepat menyesuaikan diri dalam suasana berbeza.",
+        "kelemahan": "Mudah berubah fikiran, cepat bosan dan kadangkala sukar fokus pada satu perkara sahaja."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Libra, Aquarius, Aries, Leo",
+        "gaya_percintaan": "Penuh perbualan menarik, gurauan cerdas dan menghargai pasangan yang turut menjadi sahabat terbaik.",
+        "keserasian_intim": "Bermula dari minda dan komunikasi. Suka variasi, keterbukaan dan suasana santai yang membolehkan kedua-dua pihak bebas berekspresi tanpa rasa janggal."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Media, penulisan, pemasaran, pengajaran, perhubungan awam dan teknologi digital.",
+        "gaya_bekerja": "Pantas, serba boleh dan sangat cemerlang dalam persekitaran yang dinamik."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Mudah faham melalui perbincangan, peta minda, audio dan pelbagai sumber bacaan.",
+        "jurusan_sesuai": "Komunikasi, bahasa, kewartawanan, pemasaran digital, psikologi."
+      },
+      "sosial": "Ramah, mudah mencipta kawan baharu dan sentiasa mempunyai topik perbualan menarik.",
+      "kawan": "Libra, Aquarius, Aries — rakan yang gemar bertukar idea dan keluar meneroka.",
+      "musuh": "Virgo dan Pisces. Jelas dengan komitmen agar tidak disalah ertikan sebagai kurang serius.",
+      "warna_sesuai": [
+        { "nama": "Kuning Cerah", "hex": "#FACC15" },
+        { "nama": "Biru Langit", "hex": "#38BDF8" },
+        { "nama": "Hijau Pudina", "hex": "#86EFAC" }
+      ]
+    },
+    {
+      "id": "cancer",
+      "nama": "Cancer",
+      "simbol": "Ketam",
+      "elemen": "Air",
+      "julat_tarikh": "21 Jun – 22 Julai",
+      "personaliti_diri": {
+        "teras": "Berhati lembut, sangat menjaga keluarga dan berintuisi tajam. Mempunyai naluri melindungi yang kuat.",
+        "kekuatan": "Penyayang, setia, empatik, kreatif dan mengingati perincian penting orang tersayang.",
+        "kelemahan": "Mudah terasa hati, emosi turun naik dan cenderung menyembunyikan luka dalam diam."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Scorpio, Pisces, Taurus, Virgo",
+        "gaya_percintaan": "Romantis, penuh perhatian dan mengutamakan rasa selamat serta keikhlasan hati.",
+        "keserasian_intim": "Sangat berpaksikan emosi dan kepercayaan. Apabila hati benar-benar selesa, keintiman menjadi begitu hangat, lembut dan mendalam."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Kesihatan, pendidikan, hospitaliti, kaunseling, hartanah dan pengurusan keluarga/jenama.",
+        "gaya_bekerja": "Prihatin, boleh dipercayai dan sangat menyokong kebajikan pasukan."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Berfungsi terbaik di ruang yang tenang, selesa dan berkaitan dengan nilai kemanusiaan.",
+        "jurusan_sesuai": "Kejururawatan, psikologi, pendidikan, pemakanan, sejarah atau sastera."
+      },
+      "sosial": "Sahabat penyayang yang sering menjadi tempat meluah perasaan serta menjaga keakraban kumpulan.",
+      "kawan": "Scorpio, Pisces, Taurus — rakan yang menghargai kesetiaan emosi.",
+      "musuh": "Aries dan Libra. Nyatakan perasaan secara terus terang supaya tidak memendam rasa terlalu lama.",
+      "warna_sesuai": [
+        { "nama": "Perak Lembut", "hex": "#CBD5E1" },
+        { "nama": "Biru Laut Lembut", "hex": "#93C5FD" },
+        { "nama": "Putih Mutiara", "hex": "#F8FAFC" }
+      ]
+    },
+    {
+      "id": "leo",
+      "nama": "Leo",
+      "simbol": "Singa",
+      "elemen": "Api",
+      "julat_tarikh": "23 Julai – 22 Ogos",
+      "personaliti_diri": {
+        "teras": "Berkeyakinan tinggi, murah hati dan penuh daya tarikan pentas. Suka membawa kegembiraan serta semangat kepada sekeliling.",
+        "kekuatan": "Berani, setia, kreatif, berkarisma dan pandai memberi semangat kepada orang lain.",
+        "kelemahan": "Kadangkala terlalu inginkan pengiktirafan, agak degil dan sensitif terhadap kritikan terbuka."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Aries, Sagittarius, Gemini, Libra",
+        "gaya_percintaan": "Penuh kemesraan, suka memuji dan menunjukkan rasa bangga terhadap pasangan di khalayak ramai.",
+        "keserasian_intim": "Hangat, romantis dan penuh perhatian. Menghargai pasangan yang memberi penghargaan tulus serta turut menyumbang kehangatan dan kreativiti dalam hubungan."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Hiburan, kepimpinan korporat, pemasaran, pengacaraan, fesyen dan keusahawanan kreatif.",
+        "gaya_bekerja": "Bersemangat, berorientasikan kecemerlangan dan berjaya apabila diberi tanggungjawab menonjol."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Menyerlah melalui pembentangan, projek kreatif dan pengiktirafan usaha.",
+        "jurusan_sesuai": "Seni persembahan, pengurusan jenama, perhubungan awam, kepimpinan organisasi."
+      },
+      "sosial": "Ceria, pemurah dan sering menjadi pusat perhatian yang menyenangkan dalam majlis.",
+      "kawan": "Aries, Sagittarius, Libra — sahabat yang meraikan semangat dan kesetiaan.",
+      "musuh": "Taurus dan Scorpio. Beri ruang untuk pasangan/rakan turut memegang peranan penting.",
+      "warna_sesuai": [
+        { "nama": "Emas Cerah", "hex": "#EAB308" },
+        { "nama": "Oren Pic", "hex": "#FB923C" },
+        { "nama": "Ungu Diraja", "hex": "#8B5CF6" }
+      ]
+    },
+    {
+      "id": "virgo",
+      "nama": "Virgo",
+      "simbol": "Dara",
+      "elemen": "Tanah",
+      "julat_tarikh": "23 Ogos – 22 September",
+      "personaliti_diri": {
+        "teras": "Teliti, analitikal dan gemar membantu dengan cara yang praktikal. Sangat peka terhadap perincian serta kualiti.",
+        "kekuatan": "Rajin, sistematik, boleh dipercayai, rendah diri dan cekap menyelesaikan masalah rumit.",
+        "kelemahan": "Cenderung terlebih berfikir, terlalu mengkritik diri sendiri dan agak sukar menerima ketidaksempurnaan."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Taurus, Capricorn, Cancer, Scorpio",
+        "gaya_percintaan": "Menunjukkan kasih melalui keprihatinan kecil, kesetiaan harian dan kesediaan membantu.",
+        "keserasian_intim": "Teliti, penyayang dan penuh rasa hormat. Mengutamakan kebersihan, keselesaan dan kepekaan terhadap keperluan pasangan agar kedua-dua pihak benar-benar puas dan tenang."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Kesihatan, farmasi, penyelidikan, perakaunan, penyuntingan dan analitik data.",
+        "gaya_bekerja": "Sangat teratur, menepati masa dan konsisten menghasilkan kerja bermutu tinggi."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Nota terperinci, senarai semak dan kajian berasaskan fakta serta struktur.",
+        "jurusan_sesuai": "Perubatan, farmasi, sains data, perakaunan, kejuruteraan sistem."
+      },
+      "sosial": "Sopan dan tidak suka gosip; rakan sangat menghargai nasihatnya yang jujur dan praktikal.",
+      "kawan": "Taurus, Capricorn, Cancer — rakan yang menghargai kestabilan dan ketulenan.",
+      "musuh": "Gemini dan Sagittarius. Belajar melonggarkan sedikit standard pada perkara kecil.",
+      "warna_sesuai": [
+        { "nama": "Hijau Zaitun", "hex": "#65A30D" },
+        { "nama": "Krim Lembut", "hex": "#FDE68A" },
+        { "nama": "Biru Kelasi", "hex": "#1E3A8A" }
+      ]
+    },
+    {
+      "id": "libra",
+      "nama": "Libra",
+      "simbol": "Neraca",
+      "elemen": "Angin",
+      "julat_tarikh": "23 September – 22 Oktober",
+      "personaliti_diri": {
+        "teras": "Pencinta keseimbangan, keadilan dan keindahan. Sangat berbakat membina suasana yang harmoni.",
+        "kekuatan": "Berdiplomasi, adil, ramah, berjiwa seni dan bijak menenangkan konflik.",
+        "kelemahan": "Sukar membuat keputusan muktamad, kadangkala terlalu ingin memuaskan hati semua pihak."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Gemini, Aquarius, Leo, Sagittarius",
+        "gaya_percintaan": "Romantis, sopan dan suka memastikan hubungan terasa seimbang serta penuh keindahan.",
+        "keserasian_intim": "Menghargai keserasian, suasana estetik dan komunikasi timbal balik yang lembut. Keintiman terasa paling harmoni apabila kedua-dua pihak saling memberi dan menerima."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Undang-undang, diplomasi, reka bentuk, perhubungan awam, fesyen dan sumber manusia.",
+        "gaya_bekerja": "Kolaboratif, adil dan berkebolehan menyatukan pelbagai pendapat."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Mudah menyerap melalui kajian kumpulan, visual harmoni dan perbahasan seimbang.",
+        "jurusan_sesuai": "Undang-undang, seni reka, komunikasi, diplomasi, psikologi organisasi."
+      },
+      "sosial": "Menyenangkan, mudah bergaul dan sering menjadi jambatan penghubung antara dua pihak berbeza.",
+      "kawan": "Gemini, Aquarius, Leo — sahabat yang menghargai perbualan cerdas dan cita rasa baik.",
+      "musuh": "Cancer dan Capricorn. Berlatih menyatakan pendirian sendiri dengan jelas tanpa rasa bersalah.",
+      "warna_sesuai": [
+        { "nama": "Lavender Pastel", "hex": "#A78BFA" },
+        { "nama": "Merah Jambu Lembut", "hex": "#F472B6" },
+        { "nama": "Biru Pastel", "hex": "#93C5FD" }
+      ]
+    },
+    {
+      "id": "scorpio",
+      "nama": "Scorpio",
+      "simbol": "Kala Jengking",
+      "elemen": "Air",
+      "julat_tarikh": "23 Oktober – 21 November",
+      "personaliti_diri": {
+        "teras": "Mendalam, tegas dan sangat komited. Mempunyai kepekaan tinggi dalam membaca niat serta emosi tersirat.",
+        "kekuatan": "Setia, berani, berfokus tinggi, bijak menyimpan rahsia dan penuh daya tahan.",
+        "kelemahan": "Mudah cemburu, sukar melupakan kesakitan lama dan cenderung bersikap terlalu mengawal apabila bimbang."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Cancer, Pisces, Virgo, Capricorn",
+        "gaya_percintaan": "Sangat mendalam, eksklusif dan tidak gemar hubungan separuh hati.",
+        "keserasian_intim": "Penuh intensiti emosi, kepercayaan mutlak dan daya tarikan yang kuat. Menghargai kejujuran penuh serta keterikatan jiwa yang mendalam bersama pasangan."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Penyelidikan, psikologi, kewangan korporat, forensik, perubatan dan strategi.",
+        "gaya_bekerja": "Fokus mendalam, tidak gentar krisis dan sangat tekun sehingga ke akar masalah."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Menggemari kajian mendalam, topik mencabar dan ruang belajar tanpa gangguan.",
+        "jurusan_sesuai": "Psikologi, kriminologi, bioteknologi, perubatan, sains kewangan."
+      },
+      "sosial": "Tenang dan misteri; tidak cepat rapat tetapi sangat setia kepada sahabat terpilih.",
+      "kawan": "Cancer, Pisces, Capricorn — rakan yang jujur dan tahan ujian masa.",
+      "musuh": "Leo dan Aquarius. Elakkan pertelingkahan kuasa dengan memilih keterbukaan berbanding berahsia.",
+      "warna_sesuai": [
+        { "nama": "Merah Marun", "hex": "#881337" },
+        { "nama": "Hitam Arang", "hex": "#1E293B" },
+        { "nama": "Ungu Gelap", "hex": "#6D28D9" }
+      ]
+    },
+    {
+      "id": "sagittarius",
+      "nama": "Sagittarius",
+      "simbol": "Pemanah",
+      "elemen": "Api",
+      "julat_tarikh": "22 November – 21 Disember",
+      "personaliti_diri": {
+        "teras": "Optimistik, pencinta ilmu dan kebebasan. Sentiasa ingin meneroka horizon baharu melalui perjalanan dan pengalaman.",
+        "kekuatan": "Jujur, bersemangat, berfikiran luas, kelakar dan suka membantu orang lain melihat sisi positif.",
+        "kelemahan": "Kadangkala terlalu terus terang tanpa tapisan, mudah bosan dan agak sukar terikat pada jadual ketat."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Aries, Leo, Libra, Aquarius",
+        "gaya_percintaan": "Terbuka, penuh pengembaraan dan menghargai pasangan yang menghormati ruang peribadi.",
+        "keserasian_intim": "Ceria, spontan dan gemar suasana santai yang tidak terasa kaku. Hubungan intim berkembang baik bersama pasangan yang terbuka dan suka bergelak ketawa."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Pelancongan, pendidikan tinggi, falsafah, media, sukan luar dan perniagaan antarabangsa.",
+        "gaya_bekerja": "Bebas, berwawasan dan sangat berkesan dalam kerja yang membawa variasi."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Mudah faham melalui pemahaman konsep besar, diskusi budaya dan pengalaman luar bilik darjah.",
+        "jurusan_sesuai": "Pengajian antarabangsa, falsafah, pelancongan, pendidikan, media."
+      },
+      "sosial": "Ceria, jujur dan sering membawa cerita inspirasi serta tenaga positif kepada kumpulan.",
+      "kawan": "Aries, Leo, Aquarius — rakan kembara yang sehaluan dan berfikiran terbuka.",
+      "musuh": "Virgo dan Pisces. Jaga kehalusan kata ketika memberi pendapat agar tidak mengguris perasaan.",
+      "warna_sesuai": [
+        { "nama": "Ungu Violet", "hex": "#7C3AED" },
+        { "nama": "Biru Nilam", "hex": "#1D4ED8" },
+        { "nama": "Oren Senja", "hex": "#EA580C" }
+      ]
+    },
+    {
+      "id": "capricorn",
+      "nama": "Capricorn",
+      "simbol": "Kambing Gunung",
+      "elemen": "Tanah",
+      "julat_tarikh": "22 Disember – 19 Januari",
+      "personaliti_diri": {
+        "teras": "Berdisiplin, bercita-cita tinggi dan matang. Sanggup bekerja keras secara konsisten demi kestabilan masa depan.",
+        "kekuatan": "Bertanggungjawab, sabar, realistik, berintegriti dan sangat bijak merancang jangka panjang.",
+        "kelemahan": "Kadangkala terlalu serius, sukar meminta bantuan dan mudah memendam tekanan kerja."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Taurus, Virgo, Scorpio, Pisces",
+        "gaya_percintaan": "Tenang, setia dan menunjukkan cinta melalui komitmen nyata serta perlindungan jangka panjang.",
+        "keserasian_intim": "Mantap, sabar dan semakin hangat apabila kepercayaan terbina kukuh. Di balik sifat serius, tersembunyi keintiman yang sangat setia dan penuh perhatian."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Pengurusan eksekutif, kejuruteraan, kewangan, undang-undang, hartanah dan pentadbiran.",
+        "gaya_bekerja": "Terancang, cekal dan cemerlang memikul tanggungjawab penting."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Berdisiplin, berorientasikan sasaran dan suka struktur sukatan yang jelas.",
+        "jurusan_sesuai": "Pengurusan perniagaan, kewangan, kejuruteraan, undang-undang, ekonomi."
+      },
+      "sosial": "Matang dan boleh dipercayai; mungkin nampak pendiam di awal tetapi sangat setia kepada rakan rapat.",
+      "kawan": "Taurus, Virgo, Scorpio — sahabat yang menghargai kesungguhan dan kejujuran.",
+      "musuh": "Aries dan Libra. Luangkan masa berehat dan berkongsi rasa agar tidak kelihatan terlalu dingin.",
+      "warna_sesuai": [
+        { "nama": "Kelabu Arang", "hex": "#334155" },
+        { "nama": "Hijau Hutan", "hex": "#166534" },
+        { "nama": "Coklat Gelap", "hex": "#5C4033" }
+      ]
+    },
+    {
+      "id": "aquarius",
+      "nama": "Aquarius",
+      "simbol": "Pembawa Air",
+      "elemen": "Angin",
+      "julat_tarikh": "20 Januari – 18 Februari",
+      "personaliti_diri": {
+        "teras": "Inovatif, berfikiran bebas dan berorientasikan masa depan. Gemar memikirkan cara baharu untuk kebaikan masyarakat.",
+        "kekuatan": "Kreatif, adil, berdikari, pintar melihat sudut pandang unik dan mesra tanpa prejudis.",
+        "kelemahan": "Kadangkala sukar dibaca dari segi emosi, agak degil pada prinsip dan suka menyendiri apabila tertekan."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Gemini, Libra, Aries, Sagittarius",
+        "gaya_percintaan": "Bermula sebagai kawan rapat; menghargai kebebasan, keserasian fikiran dan rasa hormat bersama.",
+        "keserasian_intim": "Kreatif, terbuka dan tidak suka dibatasi oleh jangkaan kaku. Keintiman berkembang hebat apabila wujud ruang selesa untuk saling memahami secara mental dan emosi."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Teknologi, sains, penyelidikan, kerja kemanusiaan, reka bentuk UX dan inovasi sosial.",
+        "gaya_bekerja": "Bebas, berasaskan idea baharu dan cemerlang dalam projek masa depan."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Berfikiran konseptual, suka eksperimen dan memahami sebab di sebalik fakta.",
+        "jurusan_sesuai": "Sains komputer, kejuruteraan, sosiologi, astronomi, reka bentuk produk."
+      },
+      "sosial": "Terbuka kepada pelbagai latar belakang dan menghargai komuniti yang berkongsi visi positif.",
+      "kawan": "Gemini, Libra, Sagittarius — rakan yang meraikan keunikan dan kebebasan berfikir.",
+      "musuh": "Taurus dan Scorpio. Kongsi perasaan peribadi sedikit demi sedikit supaya orang tersayang tidak terasa jauh.",
+      "warna_sesuai": [
+        { "nama": "Biru Elektrik", "hex": "#0EA5E9" },
+        { "nama": "Ungu Muda", "hex": "#C4B5FD" },
+        { "nama": "Turquoise", "hex": "#2DD4BF" }
+      ]
+    },
+    {
+      "id": "pisces",
+      "nama": "Pisces",
+      "simbol": "Ikan Kembar",
+      "elemen": "Air",
+      "julat_tarikh": "19 Februari – 20 Mac",
+      "personaliti_diri": {
+        "teras": "Berjiwa lembut, imaginatif dan penuh belas kasihan. Sangat peka terhadap suasana serta perasaan orang lain.",
+        "kekuatan": "Empatik, kreatif, pemaaf, intuitif dan mudah menghargai keindahan seni serta rohani.",
+        "kelemahan": "Mudah terpengaruh oleh emosi sekitar, cenderung mengelak realiti yang berat dan sukar berkata tidak."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Cancer, Scorpio, Taurus, Capricorn",
+        "gaya_percintaan": "Puitis, lembut dan penuh pengorbanan; mendambakan ikatan jiwa yang mendalam.",
+        "keserasian_intim": "Romantis, penuh kelembutan dan sangat prihatin terhadap kebahagiaan pasangan. Suasana tenang dan kata-kata kasih menjadikan hubungan intim terasa begitu akrab."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Seni, muzik, penulisan kreatif, kesihatan, terapi, fotografi dan kebajikan sosial.",
+        "gaya_bekerja": "Berjiwa halus, fleksibel dan paling menyerlah apabila kerja mempunyai makna emosi atau kreatif."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Visual, muzik dan penceritaan; mudah faham apabila imaginasi turut dilibatkan.",
+        "jurusan_sesuai": "Seni visual, muzik, psikologi, kejururawatan, penulisan kreatif."
+      },
+      "sosial": "Pendengar yang amat sabar dan penuh empati; mudah disenangi kerana kelembutan hati.",
+      "kawan": "Cancer, Scorpio, Taurus — rakan yang melindungi dan tidak mengambil kesempatan.",
+      "musuh": "Gemini dan Sagittarius. Bina batasan peribadi yang jelas dan berlatih membuat keputusan berpijak pada realiti.",
+      "warna_sesuai": [
+        { "nama": "Biru Laut Pastel", "hex": "#7DD3FC" },
+        { "nama": "Hijau Laut", "hex": "#5EEAD4" },
+        { "nama": "Lavender Lembut", "hex": "#DDD6FE" }
+      ]
+    }
+  ],
+  "zodiak_cusp": [
+    {
+      "id": "cusp_pisces_aries",
+      "nama": "Aries Hibrid Pisces (Pisces–Aries Cusp)",
+      "label_pendek": "Pisces–Aries",
+      "tanda_1": "pisces",
+      "tanda_2": "aries",
+      "sempadan_bulan": 3,
+      "sempadan_hari": 21,
+      "simbol": "Ikan & Biri-biri",
+      "elemen": "Air + Api",
+      "julat_tarikh": "18 Mac – 24 Mac",
+      "personaliti_diri": {
+        "teras": "Cusp Kelahiran Semula — menggabungkan kelembutan intuisi Pisces dengan keberanian pantas Aries.",
+        "kekuatan": "Berani bermimpi besar dan benar-benar bertindak; empatik namun tegas mempertahankan pendirian.",
+        "kelemahan": "Kadangkala terperangkap antara keinginan berehat secara emosi dan dorongan bertindak segera."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Leo, Scorpio, Cancer, Sagittarius",
+        "gaya_percintaan": "Romantis dan puitis seperti Pisces namun jujur serta bersemangat seperti Aries.",
+        "keserasian_intim": "Keseimbangan unik antara kelembutan penuh perasaan dan kehangatan spontan. Memerlukan pasangan yang menghargai kedua-dua sisi lembut dan berani."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Keusahawanan kreatif, pengarahan seni, kejurulatihan, media dan inovasi sosial.",
+        "gaya_bekerja": "Berpandangan jauh dan pantas melaksanakan idea bernas."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Gabungan imaginasi kreatif dengan tugasan praktikal pantas.",
+        "jurusan_sesuai": "Seni media, psikologi gunaan, keusahawanan kreatif, pemasaran."
+      },
+      "sosial": "Bersemangat namun prihatin; mudah menggerakkan orang lain dengan kata-kata yang menyentuh hati.",
+      "kawan": "Sagittarius, Cancer, Aquarius.",
+      "musuh": "Capricorn atau Virgo jika terlalu kaku. Seimbangkan impian dan jadual supaya tenaga kekal terarah.",
+      "warna_sesuai": [
+        { "nama": "Koral Hangat", "hex": "#FB7185" },
+        { "nama": "Turquoise", "hex": "#2DD4BF" },
+        { "nama": "Putih Mutiara", "hex": "#F8FAFC" }
+      ]
+    },
+    {
+      "id": "cusp_aries_taurus",
+      "nama": "Aries Hibrid Taurus (Aries–Taurus Cusp)",
+      "label_pendek": "Aries–Taurus",
+      "tanda_1": "aries",
+      "tanda_2": "taurus",
+      "sempadan_bulan": 4,
+      "sempadan_hari": 20,
+      "simbol": "Biri-biri & Lembu",
+      "elemen": "Api + Tanah",
+      "julat_tarikh": "17 April – 23 April",
+      "personaliti_diri": {
+        "teras": "Cusp Kekuasaan — menggabungkan semangat pemula Aries dengan ketekunan kukuh Taurus.",
+        "kekuatan": "Berani memulakan projek dan cukup tabah untuk menyiapkannya sehingga membuahkan hasil nyata.",
+        "kelemahan": "Boleh menjadi sangat keras kepala apabila digesa atau apabila rancangan tidak berjalan lancar."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Leo, Capricorn, Virgo, Libra",
+        "gaya_percintaan": "Penuh semangat namun amat setia dan bersedia membina kestabilan jangka panjang.",
+        "keserasian_intim": "Gabungan tenaga berani dan sentuhan penuh rasa. Menghargai pasangan yang konsisten, jujur dan menikmati kedekatan yang hangat serta tenang."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Pengurusan perniagaan, hartanah, kejuruteraan, kewangan dan kepimpinan operasi.",
+        "gaya_bekerja": "Pantas menetapkan hala tuju namun tetap teliti mengurus hasil."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Praktikal, berorientasikan sasaran dan suka aplikasi dunia sebenar.",
+        "jurusan_sesuai": "Pengurusan perniagaan, kewangan, kejuruteraan, seni bina."
+      },
+      "sosial": "Dihormati kerana ketegasan dan kebolehpercayaan; rakan selalu merujuk untuk nasihat praktikal.",
+      "kawan": "Virgo, Leo, Capricorn.",
+      "musuh": "Aquarius atau Scorpio jika berebut kuasa. Berlatih bertolak ansur dalam perkara kecil.",
+      "warna_sesuai": [
+        { "nama": "Merah Terracotta", "hex": "#C2410C" },
+        { "nama": "Hijau Zamrud", "hex": "#10B981" },
+        { "nama": "Emas Lembut", "hex": "#EAB308" }
+      ]
+    },
+    {
+      "id": "cusp_taurus_gemini",
+      "nama": "Taurus Hibrid Gemini (Taurus–Gemini Cusp)",
+      "label_pendek": "Taurus–Gemini",
+      "tanda_1": "taurus",
+      "tanda_2": "gemini",
+      "sempadan_bulan": 5,
+      "sempadan_hari": 21,
+      "simbol": "Lembu & Kembar",
+      "elemen": "Tanah + Angin",
+      "julat_tarikh": "18 Mei – 24 Mei",
+      "personaliti_diri": {
+        "teras": "Cusp Tenaga — menyatukan kestabilan praktikal Taurus dengan kelincahan akal dan komunikasi Gemini.",
+        "kekuatan": "Pintar berkata-kata, berupaya menukar idea kreatif menjadi pendapatan sebenar, dan amat versatil.",
+        "kelemahan": "Kadangkala bercanggah antara keinginan berehat di zon selesa dan keinginan mencuba perkara baharu."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Libra, Virgo, Aquarius, Cancer",
+        "gaya_percintaan": "Manis, suka berbual panjang tetapi tetap mengutamakan kesetiaan dan keselesaan bersama.",
+        "keserasian_intim": "Menyatukan kepekaan sentuhan dengan komunikasi terbuka. Suasana santai dan gurauan lembut menjadikan keintiman terasa akrab."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Pemasaran, jualan, pengurusan jenama, perundingan kewangan dan media gaya hidup.",
+        "gaya_bekerja": "Pantas mengolah maklumat sambil menjaga standard kualiti praktikal."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Mudah menyerap melalui contoh nyata digabungkan dengan diskusi interaktif.",
+        "jurusan_sesuai": "Pemasaran, komunikasi, ekonomi, reka bentuk produk."
+      },
+      "sosial": "Ramah, bergaya dan mudah disenangi merentas pelbagai kumpulan usia.",
+      "kawan": "Libra, Capricorn, Aries.",
+      "musuh": "Scorpio jika terlalu mengawal. Kekalkan keseimbangan antara jadual dan ruang bebas.",
+      "warna_sesuai": [
+        { "nama": "Hijau Pudina", "hex": "#6EE7B7" },
+        { "nama": "Kuning Lembut", "hex": "#FDE047" },
+        { "nama": "Beige Hangat", "hex": "#D6B588" }
+      ]
+    },
+    {
+      "id": "cusp_gemini_cancer",
+      "nama": "Cancer Hibrid Gemini (Gemini–Cancer Cusp)",
+      "label_pendek": "Gemini–Cancer",
+      "tanda_1": "gemini",
+      "tanda_2": "cancer",
+      "sempadan_bulan": 6,
+      "sempadan_hari": 21,
+      "simbol": "Kembar & Ketam",
+      "elemen": "Angin + Air",
+      "julat_tarikh": "18 Jun – 24 Jun",
+      "personaliti_diri": {
+        "teras": "Cusp Keajaiban — menggabungkan kecerdasan komunikasi Gemini dengan kehangatan emosi serta intuisi Cancer.",
+        "kekuatan": "Pintar menjiwai perasaan orang lain, penyayang, kreatif dan sangat mudah membina kepercayaan.",
+        "kelemahan": "Perubahan mood boleh berlaku pantas apabila fikiran dan emosi tidak seiring."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Libra, Pisces, Scorpio, Taurus",
+        "gaya_percintaan": "Penuh perbualan mendalam, kata-kata manis dan rasa melindungi yang kuat terhadap pasangan.",
+        "keserasian_intim": "Keseimbangan sempurna antara rangsangan minda dan kehangatan emosi. Sangat menghargai belaian lembut, pujian tulus dan suasana penuh kepercayaan."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Komunikasi, pendidikan, psikologi, penulisan, hospitaliti dan pengurusan komuniti.",
+        "gaya_bekerja": "Peka terhadap dinamika pasukan dan cekap menyatukan idea dengan keperluan manusia."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Mudah faham melalui cerita, perbincangan santai dan kaitan emosi dengan topik.",
+        "jurusan_sesuai": "Psikologi, pendidikan, komunikasi massa, penulisan kreatif, kesihatan."
+      },
+      "sosial": "Dikenali sebagai rakan yang bijak, menghiburkan dan sentiasa sudi mendengar masalah.",
+      "kawan": "Pisces, Libra, Leo.",
+      "musuh": "Capricorn atau Sagittarius jika terlalu dingin atau tergesa-gesa. Luangkan masa menenangkan fikiran sebelum membuat keputusan.",
+      "warna_sesuai": [
+        { "nama": "Biru Langit", "hex": "#7DD3FC" },
+        { "nama": "Lavender Lembut", "hex": "#C4B5FD" },
+        { "nama": "Perak Halus", "hex": "#E2E8F0" }
+      ]
+    },
+    {
+      "id": "cusp_cancer_leo",
+      "nama": "Leo Hibrid Cancer (Cancer–Leo Cusp)",
+      "label_pendek": "Cancer–Leo",
+      "tanda_1": "cancer",
+      "tanda_2": "leo",
+      "sempadan_bulan": 7,
+      "sempadan_hari": 23,
+      "simbol": "Ketam & Singa",
+      "elemen": "Air + Api",
+      "julat_tarikh": "20 Julai – 26 Julai",
+      "personaliti_diri": {
+        "teras": "Cusp Guncangan (Oscillation) — memadukan kelembutan empati Cancer dengan keyakinan berani Leo.",
+        "kekuatan": "Penuh kasih, berkarisma, murah hati dan sangat melindungi keluarga serta sahabat sejati.",
+        "kelemahan": "Boleh berubah daripada sangat pemalu kepada sangat tegas apabila rasa tidak dihargai."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Scorpio, Sagittarius, Pisces, Aries",
+        "gaya_percintaan": "Sangat romantis, setia dan suka memanjakan pasangan dengan perhatian luar biasa.",
+        "keserasian_intim": "Gabungan kehangatan api dan kedalaman emosi air. Paling serasi dengan pasangan yang konsisten menunjukkan penghargaan serta kasih sayang yang tulus."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Seni kreatif, pengacaraan, hospitaliti mewah, keusahawanan keluarga dan pengurusan jenama.",
+        "gaya_bekerja": "Menyatukan kepimpinan yang tegas dengan keprihatinan kepada kebajikan pasukan."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Berkembang baik apabila diberi sokongan emosi dan peluang tampil kreatif.",
+        "jurusan_sesuai": "Seni persembahan, pengurusan hotel, pemasaran, psikologi."
+      },
+      "sosial": "Hangat dan pemurah; sentiasa membuatkan tetamu atau rakan rasa dialu-alukan.",
+      "kawan": "Aries, Pisces, Libra.",
+      "musuh": "Aquarius atau Capricorn jika kurang peka emosi. Terus terang tentang keperluan hati tanpa merajuk lama.",
+      "warna_sesuai": [
+        { "nama": "Oren Pic", "hex": "#FDBA74" },
+        { "nama": "Emas Mutiara", "hex": "#FACC15" },
+        { "nama": "Perak Cerah", "hex": "#CBD5E1" }
+      ]
+    },
+    {
+      "id": "cusp_leo_virgo",
+      "nama": "Virgo Hibrid Leo (Leo–Virgo Cusp)",
+      "label_pendek": "Leo–Virgo",
+      "tanda_1": "leo",
+      "tanda_2": "virgo",
+      "sempadan_bulan": 8,
+      "sempadan_hari": 23,
+      "simbol": "Singa & Dara",
+      "elemen": "Api + Tanah",
+      "julat_tarikh": "20 Ogos – 26 Ogos",
+      "personaliti_diri": {
+        "teras": "Cusp Pendedahan — menggabungkan karisma berani Leo dengan ketelitian teratur Virgo.",
+        "kekuatan": "Berwawasan besar tetapi tetap praktikal; sangat berdedikasi mencapai kecemerlangan kerja.",
+        "kelemahan": "Boleh terlalu menuntut kesempurnaan terhadap diri sendiri mahupun orang di sekeliling."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Taurus, Capricorn, Sagittarius, Libra",
+        "gaya_percintaan": "Romantis yang teratur — memberi kejutan bermakna di samping perhatian praktikal harian.",
+        "keserasian_intim": "Hangat dan teliti; mengutamakan keselesaan serta kepuasan kedua-dua pihak dengan keyakinan yang tenang."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Pengurusan eksekutif, perubatan, kewangan, reka bentuk, penerbitan dan strategi.",
+        "gaya_bekerja": "Pantas, tersusun dan tidak mudah berkompromi terhadap kualiti."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Kombinasi analisis terperinci dengan pembentangan yang kemas dan berkeyakinan.",
+        "jurusan_sesuai": "Pengurusan, perubatan, kejuruteraan, media kreatif."
+      },
+      "sosial": "Menyenangkan, berpengetahuan dan sering membantu rakan menyusun rancangan hidup atau kerja.",
+      "kawan": "Taurus, Gemini, Aries.",
+      "musuh": "Pisces atau Aquarius jika dianggap kurang tersusun. Raikan kemajuan kecil dan elakkan teguran terlalu tajam.",
+      "warna_sesuai": [
+        { "nama": "Hijau Sage", "hex": "#86EFAC" },
+        { "nama": "Emas Amber", "hex": "#D97706" },
+        { "nama": "Putih Krim", "hex": "#FAF9F6" }
+      ]
+    },
+    {
+      "id": "cusp_virgo_libra",
+      "nama": "Libra Hibrid Virgo (Virgo–Libra Cusp)",
+      "label_pendek": "Virgo–Libra",
+      "tanda_1": "virgo",
+      "tanda_2": "libra",
+      "sempadan_bulan": 9,
+      "sempadan_hari": 23,
+      "simbol": "Dara & Neraca",
+      "elemen": "Tanah + Angin",
+      "julat_tarikh": "20 September – 26 September",
+      "personaliti_diri": {
+        "teras": "Cusp Keindahan — memadukan ketajaman analisis Virgo dengan cita rasa estetika dan diplomasi Libra.",
+        "kekuatan": "Berdaya cipta, sopan, teliti, adil dan mempunyai mata seni yang sangat halus.",
+        "kelemahan": "Mudah terlebih memikirkan pilihan sehingga lambat membuat keputusan akhir."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Taurus, Gemini, Aquarius, Cancer",
+        "gaya_percintaan": "Penuh adab, romantis dan gemar membina suasana rumah serta komunikasi yang indah.",
+        "keserasian_intim": "Lembut, peka dan estetik. Sangat menikmati suasana tenang, bersih dan komunikasi jujur tentang keselesaan masing-masing."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Reka bentuk grafik/dalaman, fesyen, undang-undang, diplomasi dan penjenamaan.",
+        "gaya_bekerja": "Rapi, seimbang dan menitikberatkan harmoni visual serta proses."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Nota estetik, struktur jelas dan perbincangan harmoni.",
+        "jurusan_sesuai": "Seni reka, seni bina, undang-undang, perhubungan awam."
+      },
+      "sosial": "Ramah, berkelas dan bijak meredakan ketegangan antara rakan.",
+      "kawan": "Gemini, Taurus, Capricorn.",
+      "musuh": "Aries jika terlalu mendesak. Tetapkan tarikh akhir membuat keputusan agar tidak berlarutan.",
+      "warna_sesuai": [
+        { "nama": "Lavender Pastel", "hex": "#A78BFA" },
+        { "nama": "Hijau Zaitun Lembut", "hex": "#84CC16" },
+        { "nama": "Merah Jambu Debu", "hex": "#F472B6" }
+      ]
+    },
+    {
+      "id": "cusp_libra_scorpio",
+      "nama": "Scorpio Hibrid Libra (Libra–Scorpio Cusp)",
+      "label_pendek": "Libra–Scorpio",
+      "tanda_1": "libra",
+      "tanda_2": "scorpio",
+      "sempadan_bulan": 10,
+      "sempadan_hari": 23,
+      "simbol": "Neraca & Kala Jengking",
+      "elemen": "Angin + Air",
+      "julat_tarikh": "20 Oktober – 26 Oktober",
+      "personaliti_diri": {
+        "teras": "Cusp Drama & Kritikan — menggabungkan keanggunan diplomasi Libra dengan kedalaman serta ketajaman Scorpio.",
+        "kekuatan": "Berkarisma, bijak membaca situasi, jujur, setia dan sangat berpengaruh dalam perundingan.",
+        "kelemahan": "Kadangkala terlalu tegas dalam mengkritik dan mudah berasa gelisah apabila dikhianati."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Cancer, Pisces, Aquarius, Gemini",
+        "gaya_percintaan": "Mempesonakan, penuh perhatian dan mendambakan hubungan yang adil serta sangat mendalam.",
+        "keserasian_intim": "Kaya dengan daya tarikan semula jadi, kelembutan romantis dan keintiman emosi yang kuat. Kepercayaan mutlak adalah kunci utama."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Undang-undang, kewartawanan penyiasatan, strategi korporat, seni dan psikologi.",
+        "gaya_bekerja": "Diplomatik di permukaan tetapi sangat fokus dan berprinsip dalam tindakan."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Suka mengkaji sebab tersirat, perbahasan mendalam dan kajian kes kompleks.",
+        "jurusan_sesuai": "Undang-undang, psikologi, sains politik, kewartawanan, kewangan."
+      },
+      "sosial": "Mempunyai aura menarik yang membuat orang mudah percaya dan gemar berbincang topik bermakna.",
+      "kawan": "Gemini, Pisces, Virgo.",
+      "musuh": "Leo atau Aries jika berlaku pertentangan ego. Gunakan kelembutan diplomatik sebelum nada suara meninggi.",
+      "warna_sesuai": [
+        { "nama": "Ungu Plum", "hex": "#7E22CE" },
+        { "nama": "Merah Marun", "hex": "#9F1239" },
+        { "nama": "Kelabu Mutiara", "hex": "#94A3B8" }
+      ]
+    },
+    {
+      "id": "cusp_scorpio_sagittarius",
+      "nama": "Sagittarius Hibrid Scorpio (Scorpio–Sagittarius Cusp)",
+      "label_pendek": "Scorpio–Sagittarius",
+      "tanda_1": "scorpio",
+      "tanda_2": "sagittarius",
+      "sempadan_bulan": 11,
+      "sempadan_hari": 22,
+      "simbol": "Kala Jengking & Pemanah",
+      "elemen": "Air + Api",
+      "julat_tarikh": "19 November – 25 November",
+      "personaliti_diri": {
+        "teras": "Cusp Revolusi — menyatukan fokus mendalam Scorpio dengan semangat pengembaraan bebas Sagittarius.",
+        "kekuatan": "Berani menyuarakan kebenaran, berfikiran jauh, setia dan tidak gentar mencuba pembaharuan.",
+        "kelemahan": "Boleh kelihatan terlalu terus terang atau memberontak apabila berasa terkongkong."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Aries, Leo, Cancer, Pisces",
+        "gaya_percintaan": "Penuh semangat, jujur dan suka meneroka pengalaman hidup baharu sambil mengekalkan keikhlasan.",
+        "keserasian_intim": "Hangat, berani dan penuh tenaga. Gabungan keintiman mendalam dengan rasa ceria menjadikan hubungan tidak pernah terasa hambar."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Penyelidikan lapangan, kewartawanan, teknologi, pelancongan, pendidikan tinggi dan keusahawanan.",
+        "gaya_bekerja": "Pantas bertindak dan berani membuat perubahan bermakna."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Mudah menyerap melalui kajian mendalam yang digabungkan dengan penerokaan luas.",
+        "jurusan_sesuai": "Antropologi, sains politik, media, pengajian antarabangsa, bioteknologi."
+      },
+      "sosial": "Bersemangat dan tidak hipokrit; dikagumi kerana keberanian dan pandangan hidup yang luas.",
+      "kawan": "Aries, Aquarius, Cancer.",
+      "musuh": "Taurus jika terlalu kaku. Salurkan semangat tinggi kepada matlamat positif bersama.",
+      "warna_sesuai": [
+        { "nama": "Merah Delima", "hex": "#BE123C" },
+        { "nama": "Ungu Gelap", "hex": "#6D28D9" },
+        { "nama": "Biru Nilam", "hex": "#2563EB" }
+      ]
+    },
+    {
+      "id": "cusp_sagittarius_capricorn",
+      "nama": "Capricorn Hibrid Sagittarius (Sagittarius–Capricorn Cusp)",
+      "label_pendek": "Sagittarius–Capricorn",
+      "tanda_1": "sagittarius",
+      "tanda_2": "capricorn",
+      "sempadan_bulan": 12,
+      "sempadan_hari": 22,
+      "simbol": "Pemanah & Kambing Gunung",
+      "elemen": "Api + Tanah",
+      "julat_tarikh": "19 Disember – 25 Disember",
+      "personaliti_diri": {
+        "teras": "Cusp Ramalan (Prophecy) — memadukan visi optimistik Sagittarius dengan disiplin pelaksanaan Capricorn.",
+        "kekuatan": "Berwawasan besar tetapi sangat realistik dan gigih merealisasikan cita-cita.",
+        "kelemahan": "Kadangkala terlalu keras bekerja dan sukar mengimbangi masa santai dengan tanggungjawab."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Taurus, Virgo, Leo, Libra",
+        "gaya_percintaan": "Terbuka, setia dan sangat komited membina masa depan selesa serta bermakna bersama pasangan.",
+        "keserasian_intim": "Keseimbangan menarik antara keterbukaan ceria dan keteguhan penuh perhatian. Mengutamakan kepercayaan serta keselesaan jangka panjang."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Kepimpinan projek, perundingan strategik, kewangan, pendidikan dan perniagaan global.",
+        "gaya_bekerja": "Bervisi jauh, berdisiplin tinggi dan sangat dipercayai mengemudi misi besar."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Berjadual namun suka memahami kegunaan besar ilmu terhadap masa depan.",
+        "jurusan_sesuai": "Pengurusan strategik, ekonomi, kejuruteraan, undang-undang."
+      },
+      "sosial": "Dihormati sebagai pemikir matang yang masih memiliki rasa humor segar.",
+      "kawan": "Aries, Virgo, Taurus.",
+      "musuh": "Gemini atau Pisces jika kurang sehaluan pada komitmen. Luangkan masa berehat agar tidak mudah lesu.",
+      "warna_sesuai": [
+        { "nama": "Biru Kelasi", "hex": "#1E3A8A" },
+        { "nama": "Hijau Hutan", "hex": "#15803D" },
+        { "nama": "Oren Amber", "hex": "#D97706" }
+      ]
+    },
+    {
+      "id": "cusp_capricorn_aquarius",
+      "nama": "Aquarius Hibrid Capricorn (Capricorn–Aquarius Cusp)",
+      "label_pendek": "Capricorn–Aquarius",
+      "tanda_1": "capricorn",
+      "tanda_2": "aquarius",
+      "sempadan_bulan": 1,
+      "sempadan_hari": 20,
+      "simbol": "Kambing Gunung & Pembawa Air",
+      "elemen": "Tanah + Angin",
+      "julat_tarikh": "17 Januari – 23 Januari",
+      "personaliti_diri": {
+        "teras": "Cusp Misteri & Imaginasi — menggabungkan ketabahan tersusun Capricorn dengan idea inovatif Aquarius.",
+        "kekuatan": "Berfikiran asli, matang, berdikari dan berupaya membina sistem baharu yang bertahan lama.",
+        "kelemahan": "Boleh kelihatan terlalu serius atau menjaga jarak emosi dengan orang yang baru dikenali."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Gemini, Libra, Virgo, Taurus",
+        "gaya_percintaan": "Tenang, setia dan sangat menghargai keserasian fikiran serta kebebasan peribadi.",
+        "keserasian_intim": "Kreatif dan mendalam apabila kepercayaan terbina kukuh. Suka suasana selesa di mana kedua-dua pihak bebas menjadi diri sendiri."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Teknologi, kejuruteraan, sains, penyelidikan, perancangan bandar dan inovasi sosial.",
+        "gaya_bekerja": "Visionari tetapi tetap berpijak pada jadual dan struktur pelaksanaan."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Berstruktur dengan ruang untuk eksperimen dan penyelesaian masalah unik.",
+        "jurusan_sesuai": "Sains komputer, kejuruteraan, ekonomi, astronomi, reka bentuk sistem."
+      },
+      "sosial": "Sahabat yang jujur, bijak dan setia walaupun tidak selalu menunjukkannya secara berlebihan.",
+      "kawan": "Gemini, Libra, Scorpio.",
+      "musuh": "Leo atau Aries jika berlaku pertentangan pendapat keras. Kongsi isi hati secara perlahan supaya orang lain rasa dekat.",
+      "warna_sesuai": [
+        { "nama": "Biru Elektrik", "hex": "#0284C7" },
+        { "nama": "Kelabu Perak", "hex": "#64748B" },
+        { "nama": "Lavender Gelap", "hex": "#6D28D9" }
+      ]
+    },
+    {
+      "id": "cusp_aquarius_pisces",
+      "nama": "Pisces Hibrid Aquarius (Aquarius–Pisces Cusp)",
+      "label_pendek": "Aquarius–Pisces",
+      "tanda_1": "aquarius",
+      "tanda_2": "pisces",
+      "sempadan_bulan": 2,
+      "sempadan_hari": 19,
+      "simbol": "Pembawa Air & Ikan Kembar",
+      "elemen": "Angin + Air",
+      "julat_tarikh": "16 Februari – 22 Februari",
+      "personaliti_diri": {
+        "teras": "Cusp Kepekaan — memadukan ketajaman minda inovatif Aquarius dengan kelembutan intuisi Pisces.",
+        "kekuatan": "Kreatif, penyayang, berjiwa kemanusiaan, terbuka dan memiliki imaginasi yang luar biasa.",
+        "kelemahan": "Mudah lelah apabila terlalu banyak menyerap tenaga sekeliling atau sukar menetapkan batasan."
+      },
+      "ramalan_jodoh": {
+        "pasangan_serasi": "Cancer, Scorpio, Gemini, Libra",
+        "gaya_percintaan": "Puitis, terbuka dan menghargai hubungan yang menghubungkan fikiran serta jiwa.",
+        "keserasian_intim": "Lembut, kreatif dan sangat peka kepada keselesaan pasangan. Paling harmoni dalam suasana tenang yang bebas daripada tekanan."
+      },
+      "kerjaya": {
+        "bidang_sesuai": "Seni digital, muzik, terapi, penyelidikan sosial, teknologi kreatif dan penulisan.",
+        "gaya_bekerja": "Inovatif, kolaboratif dan penuh nilai kemanusiaan."
+      },
+      "pendidikan": {
+        "gaya_belajar": "Visual, intuitif dan gemar menghubungkan idea sains dengan seni.",
+        "jurusan_sesuai": "Multimedia kreatif, psikologi, reka bentuk UX, muzik, sosiologi."
+      },
+      "sosial": "Berjiwa terbuka, mesra kepada semua dan sering menjadi inspirasi kepada rakan seni.",
+      "kawan": "Libra, Cancer, Gemini.",
+      "musuh": "Taurus atau Virgo jika terlalu membataskan kreativiti. Luangkan masa berehat sendiri untuk memulihkan tenaga.",
+      "warna_sesuai": [
+        { "nama": "Biru Laut Pastel", "hex": "#38BDF8" },
+        { "nama": "Turquoise Lembut", "hex": "#5EEAD4" },
+        { "nama": "Ungu Lavender", "hex": "#A78BFA" }
+      ]
+    }
+  ]
+}

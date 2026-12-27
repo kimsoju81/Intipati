@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "sumber": "The Destiny Code matrix (A. J. Gollov)",
+    "bahasa_asal": "Inggeris",
+    "bahasa_sasaran": "Melayu"
+  },
+  "zon_matriks": {
+    "E": {
+      "nama": "Watak / Zon Selesa",
+      "penerangan": "Titik paling penting di tengah matriks (berkait dengan Chakra Manipura). Ia menjawab persoalan 'Siapakah saya?', melambangkan sifat teras, kekuatan dalaman, serta keadaan paling selesa dan semula jadi bagi jiwa anda."
+    },
+    "A": {
+      "nama": "Potret Diri (0 tahun)",
+      "penerangan": "Terletak di bucu kiri Garisan Bumi. Ia menggambarkan bagaimana masyarakat dan persekitaran melihat diri anda—imej luaran, peranan sosial, serta refleksi sikap pertama anda apabila berhadapan dengan dunia."
+    },
+    "B": {
+      "nama": "Inti Pati Tinggi (20 tahun)",
+      "penerangan": "Terletak di puncak atas Garisan Langit. Ia merupakan sumber tenaga kerohanian, ilham tertinggi, dan bakat sokongan yang membantu anda kembali ke landasan yang betul ketika menghadapi kesukaran."
+    },
+    "C": {
+      "nama": "Karma Material (40 tahun)",
+      "penerangan": "Terletak di hujung kanan Garisan Bumi. Ia menunjukkan hubungan anda dengan dunia material—tempat tinggal, harta, pencapaian fizikal, serta pengajaran penting untuk menstabilkan rezeki dan keselesaan hidup."
+    },
+    "D": {
+      "nama": "Ekor Karma (60 tahun)",
+      "penerangan": "Terletak di hujung bawah Garisan Langit. Ia mewakili cabaran terbesar, kelemahan atau pengajaran masa lalu yang bermula dalam keadaan negatif dan perlu diimbangi menjadi kekuatan serta kebijaksanaan."
+    },
+    "F": {
+      "nama": "Bucu Generasi Lelaki Atas (10 tahun)",
+      "penerangan": "Mewakili tugas rohani dan pengajaran daripada salasilah keluarga sebelah lelaki (bapa dan datuk). Menjadi kunci kekuatan dalam membina prinsip dan keteguhan diri."
+    },
+    "G": {
+      "nama": "Bucu Generasi Perempuan Atas (30 tahun)",
+      "penerangan": "Mewakili potensi serta pengajaran rohani daripada salasilah keluarga sebelah perempuan (ibu dan nenek). Menunjukkan kekuatan tekad dan cara bertindak untuk mencapai matlamat."
+    },
+    "H": {
+      "nama": "Bucu Generasi Lelaki Bawah (50 tahun)",
+      "penerangan": "Karma material daripada salasilah keluarga lelaki. Menggambarkan pengajaran kewangan, kerajinan dan keupayaan menerima peluang atau sokongan dalam kehidupan fizikal."
+    },
+    "I": {
+      "nama": "Bucu Generasi Perempuan Bawah (70 tahun)",
+      "penerangan": "Karma material daripada salasilah keluarga perempuan. Menunjukkan keperluan, tabiat atau keinginan yang perlu dikawal dengan kebijaksanaan agar tidak menjadi beban."
+    },
+    "J": {
+      "nama": "Hubungan Dengan Ibu Bapa (Karma Anak-Ibu Bapa)",
+      "penerangan": "Menggambarkan corak hubungan anda dengan ibu bapa semasa membesar serta sistem nilai keluarga yang membentuk identiti peribadi anda."
+    },
+    "K": {
+      "nama": "Bakat Rohani & Pengalaman Lalu",
+      "penerangan": "Kemahiran semula jadi dan kebijaksanaan yang terasa sudah sebati dalam diri sejak kecil serta pengajaran penting bersama ahli keluarga terdekat."
+    },
+    "L": {
+      "nama": "Pintu Masuk Kewangan & Kerjaya",
+      "penerangan": "Titik pertemuan antara Karma Material dan Garisan Kemakmuran. Ia menunjukkan alat, pendekatan dan tindakan yang boleh membuka atau menyekat aliran pendapatan anda."
+    },
+    "M": {
+      "nama": "Pengajaran Hubungan (Ekor Karma)",
+      "penerangan": "Menjelaskan sebab di sebalik cabaran berulang dalam perhubungan serta bagaimana anda perlu mengubah corak komunikasi dan kepercayaan terhadap pasangan."
+    },
+    "N": {
+      "nama": "Zon Kompromi (Keseimbangan Hati & Wang)",
+      "penerangan": "Titik tengah di Garisan Kemakmuran yang menyeimbangkan antara keperluan peribadi, kerjaya/kewangan dan keharmonian perhubungan."
+    },
+    "O": {
+      "nama": "Zon Hubungan & Cinta ❤️",
+      "penerangan": "Tenaga utama dalam zon perhubungan yang menggambarkan ciri pasangan serasi, cara anda membina kebahagiaan peribadi serta harmoni dalam rumah tangga."
+    },
+    "P": {
+      "nama": "Zon Kewangan & Kerjaya $",
+      "penerangan": "Tenaga utama dalam zon kerjaya dan kewangan (sekitar 50% pengaruh arah kerjaya). Menunjukkan bidang pekerjaan yang paling selesa, bermakna dan menguntungkan."
+    },
+    "Q": {
+      "nama": "Hubungan Dengan Anak / Generasi Seterusnya",
+      "penerangan": "Menunjukkan corak komunikasi, kasih sayang dan harapan anda terhadap anak-anak atau generasi muda di bawah bimbingan anda."
+    },
+    "R": {
+      "nama": "Bakat Insani (Perlu Diasah)",
+      "penerangan": "Kebolehan istimewa yang dikurniakan sejak lahir tetapi perlu dilatih dan dikembangkan secara sedar agar benar-benar memberi pulangan dan kepuasan diri."
+    },
+    "S": {
+      "nama": "Pengaktifan Aliran Wang",
+      "penerangan": "Memberi petunjuk tentang sikap yang mengaktifkan rezeki serta tabiat yang perlu dielakkan supaya aliran tunai tidak tersekat."
+    },
+    "T": {
+      "nama": "Ujian Fizikal Ekor Karma",
+      "penerangan": "Aspek praktikal dan fizikal dalam ujian Ekor Karma yang mengingatkan tentang tindakan penting untuk menyempurnakan pengajaran hidup."
+    },
+    "F_H": {
+      "nama": "Garisan Generasi Lelaki",
+      "penerangan": "Menghubungkan titik F (10 tahun) ke H (50 tahun). Menggambarkan corak interaksi anda dengan tokoh lelaki, bapa dan warisan tanggungjawab keluarga sebelah lelaki."
+    },
+    "G_I": {
+      "nama": "Garisan Generasi Perempuan",
+      "penerangan": "Menghubungkan titik G (30 tahun) ke I (70 tahun). Menggambarkan corak interaksi anda dengan tokoh perempuan, ibu dan warisan empati keluarga sebelah perempuan."
+    }
+  },
+  "destinasi_penerangan": {
+    "pertama": "Destinasi Pertama (0–40 tahun — Untuk Diri Sendiri): Tempoh membentuk identiti, mengumpul ilmu, menstabilkan nilai hidup dan mempelajari pengajaran daripada Langit (B+D) serta Bumi (A+C).",
+    "kedua": "Destinasi Kedua (40–60 tahun — Untuk Dunia): Tempoh menyumbang semula pengalaman kepada keluarga dan masyarakat melalui gabungan Garisan Lelaki (F+H) dan Garisan Perempuan (G+I).",
+    "keseluruhan": "Destinasi Keseluruhan (Sepanjang Hayat): Hasil gabungan Destinasi Pertama dan Kedua yang menunjukkan arah utama dan makna hidup anda."
+  }
+}

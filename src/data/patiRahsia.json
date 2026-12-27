@@ -1,0 +1,226 @@
+{
+  "metadata": {
+    "sumber": "Kitab Pati Rahsia",
+    "pengarang": "Haji Nik Mahmud bin Ismail (Dato' Perdana Menteri Paduka Raja)",
+    "penyunting": "Al-Muallij Mustaqim ibnu Muhammad Najib",
+    "nota_ilmu": "Menurut pesanan penyunting, setiap amalan, doa, dan kaedah pernomboran klasik hendaklah difahami sebagai ikhtiar dan rujukan sejarah ilmu Melayu-Islam tanpa menyalahi akidah. Jika sesuatu rajah atau tulisan Arab kelihatan kabur pada salinan asal, ia ditanda dengan [perlu semakan manual]."
+  },
+  "abjad_hijaiyah": [
+    { "huruf": "أ", "nama": "Alif", "nilai": 1, "kumpulan": "أيقغ", "padanan_rumi": ["a", "e", "i", "o", "u"] },
+    { "huruf": "ب", "nama": "Ba", "nilai": 2, "kumpulan": "بكر", "padanan_rumi": ["b"] },
+    { "huruf": "ج", "nama": "Jim", "nilai": 3, "kumpulan": "جلش", "padanan_rumi": ["j"] },
+    { "huruf": "د", "nama": "Dal", "nilai": 4, "kumpulan": "دمت", "padanan_rumi": ["d"] },
+    { "huruf": "ه", "nama": "Ha", "nilai": 5, "kumpulan": "هنث", "padanan_rumi": ["h"] },
+    { "huruf": "و", "nama": "Wau", "nilai": 6, "kumpulan": "وسخ", "padanan_rumi": ["w", "v"] },
+    { "huruf": "ز", "nama": "Zai", "nilai": 7, "kumpulan": "زعذ", "padanan_rumi": ["z"] },
+    { "huruf": "ح", "nama": "Ha' kecil", "nilai": 8, "kumpulan": "حفض", "padanan_rumi": [] },
+    { "huruf": "ط", "nama": "Tho", "nilai": 9, "kumpulan": "طصظ", "padanan_rumi": [] },
+    { "huruf": "ي", "nama": "Ya", "nilai": 10, "kumpulan": "أيقغ", "padanan_rumi": ["y"] },
+    { "huruf": "ك", "nama": "Kaf", "nilai": 20, "kumpulan": "بكر", "padanan_rumi": ["k"] },
+    { "huruf": "ل", "nama": "Lam", "nilai": 30, "kumpulan": "جلش", "padanan_rumi": ["l"] },
+    { "huruf": "م", "nama": "Mim", "nilai": 40, "kumpulan": "دمت", "padanan_rumi": ["m"] },
+    { "huruf": "ن", "nama": "Nun", "nilai": 50, "kumpulan": "هنث", "padanan_rumi": ["n"] },
+    { "huruf": "س", "nama": "Sin", "nilai": 60, "kumpulan": "وسخ", "padanan_rumi": ["s"] },
+    { "huruf": "ع", "nama": "Ain", "nilai": 70, "kumpulan": "زعذ", "padanan_rumi": [] },
+    { "huruf": "ف", "nama": "Fa", "nilai": 80, "kumpulan": "حفض", "padanan_rumi": ["f", "p"] },
+    { "huruf": "ص", "nama": "Shod", "nilai": 90, "kumpulan": "طصظ", "padanan_rumi": [] },
+    { "huruf": "ق", "nama": "Qof", "nilai": 100, "kumpulan": "أيقغ", "padanan_rumi": ["q"] },
+    { "huruf": "ر", "nama": "Ro", "nilai": 200, "kumpulan": "بكر", "padanan_rumi": ["r"] },
+    { "huruf": "ش", "nama": "Syin", "nilai": 300, "kumpulan": "جلش", "padanan_rumi": ["c"] },
+    { "huruf": "ت", "nama": "Ta", "nilai": 400, "kumpulan": "دمت", "padanan_rumi": ["t"] },
+    { "huruf": "ث", "nama": "Tha", "nilai": 500, "kumpulan": "هنث", "padanan_rumi": [] },
+    { "huruf": "خ", "nama": "Kho", "nilai": 600, "kumpulan": "وسخ", "padanan_rumi": [] },
+    { "huruf": "ذ", "nama": "Dzal", "nilai": 700, "kumpulan": "زعذ", "padanan_rumi": [] },
+    { "huruf": "ض", "nama": "Dhod", "nilai": 800, "kumpulan": "حفض", "padanan_rumi": [] },
+    { "huruf": "ظ", "nama": "Zho", "nilai": 900, "kumpulan": "طصظ", "padanan_rumi": [] },
+    { "huruf": "غ", "nama": "Ghain", "nilai": 1000, "kumpulan": "أيقغ", "padanan_rumi": ["g"] }
+  ],
+  "huruf_jawi_melayu": {
+    "nota": "Teks asal ms. 143 menyebut 'enam huruf Melayu', namun jadual asalnya memaparkan 7 huruf Jawi tambahan [perlu semakan manual untuk padanan gantian tepat].",
+    "senarai": [
+      { "huruf": "چ", "nama": "Cha", "nilai": 2000, "gantian": "ش" },
+      { "huruf": "ڈ", "nama": "Dal Melayu", "nilai": 3000, "gantian": "د" },
+      { "huruf": "ڠ", "nama": "Nga", "nilai": 4000, "gantian": "ع / ن [perlu semakan manual]" },
+      { "huruf": "ڤ", "nama": "Pa", "nilai": 5000, "gantian": "ف" },
+      { "huruf": "ݢ", "nama": "Ga", "nilai": 6000, "gantian": "ك / ق [perlu semakan manual]" },
+      { "huruf": "ڽ", "nama": "Nya", "nilai": 7000, "gantian": "ي" },
+      { "huruf": "ۏ", "nama": "Va", "nilai": 8000, "gantian": "ب" }
+    ]
+  },
+  "buruj_dan_tabiat": [
+    { "baki": 1, "buruj": "Al-Hamal", "arab": "الحمل", "bintang": "Marikh", "tabiat": "Api", "huraian": "Cenderung bersemangat, berani, cepat bertindak dan memiliki dorongan kepimpinan." },
+    { "baki": 2, "buruj": "Al-Thur", "arab": "الثور", "bintang": "Zuhrah", "tabiat": "Tanah", "huraian": "Bersifat tenang, tekun, menghargai kestabilan dan keselesaan hidup." },
+    { "baki": 3, "buruj": "Al-Jawza'", "arab": "الجوزاء", "bintang": "Utarid", "tabiat": "Angin", "huraian": "Lincah berfikir, petah berkomunikasi dan mudah menyesuaikan diri." },
+    { "baki": 4, "buruj": "Al-Sarthon", "arab": "السرطان", "bintang": "Qamar (Bulan)", "tabiat": "Air", "huraian": "Berperasaan halus, mengutamakan keluarga dan memiliki intuisi yang kuat." },
+    { "baki": 5, "buruj": "Al-Asad", "arab": "الأسد", "bintang": "Shams (Matahari)", "tabiat": "Api", "huraian": "Berkeyakinan tinggi, berwibawa dan gemar berada di barisan hadapan." },
+    { "baki": 6, "buruj": "Al-Sanabilah", "arab": "السنبلة", "bintang": "Utarid", "tabiat": "Tanah", "huraian": "Teliti, sistematik, suka menganalisis dan menjaga perincian." },
+    { "baki": 7, "buruj": "Al-Mizan", "arab": "الميزان", "bintang": "Zuhrah", "tabiat": "Angin", "huraian": "Mengutamakan keadilan, keharmonian, seni dan hubungan baik sesama insan." },
+    { "baki": 8, "buruj": "Al-Aqrob", "arab": "العقرب", "bintang": "Marikh", "tabiat": "Air", "huraian": "Mendalam fikirannya, teguh pendirian dan berkeupayaan menyimpan rahsia." },
+    { "baki": 9, "buruj": "Al-Qus", "arab": "القوس", "bintang": "Musytari", "tabiat": "Api", "huraian": "Optimistik, suka mengembara, mencintai ilmu dan berpandangan jauh." },
+    { "baki": 10, "buruj": "Al-Jadi", "arab": "الجدي", "bintang": "Zuhal", "tabiat": "Tanah", "huraian": "Sabar, bertanggungjawab, berdisiplin dan bercita-cita tinggi." },
+    { "baki": 11, "buruj": "Al-Dalu", "arab": "الدلو", "bintang": "Utarid", "tabiat": "Angin", "huraian": "Berfikiran terbuka, sukakan pembaharuan dan mudah bersahabat." },
+    { "baki": 12, "buruj": "Al-Hut", "arab": "الحوت", "bintang": "Musytari", "tabiat": "Air", "huraian": "Berjiwa lembut, pemaaf, peka terhadap perasaan orang lain dan berunsur rohani." }
+  ],
+  "turutan_bintang_tujuh": [
+    { "nama": "Matahari", "arab": "الشمس", "sifat": "Wibawa & Urusan Penting", "huraian": "Sesuai menghadap pembesar, memohon hajat penting, dan urusan rasmi." },
+    { "nama": "Zuhrah", "arab": "الزهرة", "sifat": "Harmoni & Kasih", "huraian": "Sesuai untuk akad, persahabatan, kekeluargaan, dan seni." },
+    { "nama": "Utarid", "arab": "عطارد", "sifat": "Ilmu & Perniagaan", "huraian": "Sesuai untuk menulis, menuntut ilmu, surat-menyurat, dan jual beli." },
+    { "nama": "Bulan", "arab": "القمر", "sifat": "Perjalanan & Ketenangan", "huraian": "Sesuai untuk musafir, bertemu keluarga, dan urusan harian ringan." },
+    { "nama": "Zuhal", "arab": "زحل", "sifat": "Berhati-hati & Tegas", "huraian": "Elakkan memulakan urusan berisiko; sesuai untuk muhasabah dan kerja statik." },
+    { "nama": "Musytari", "arab": "المشتري", "sifat": "Berkat & Rezeki", "huraian": "Sangat baik untuk berniaga, berdoa, kebajikan, dan memulakan projek." },
+    { "nama": "Marikh", "arab": "المريخ", "sifat": "Tegas & Berjaga-jaga", "huraian": "Sesuai untuk kerja memerlukan ketegasan; kawal emosi daripada pertikaian." }
+  ],
+  "permulaan_hari_bintang": {
+    "Ahad": 0,
+    "Bulan_nota": "Indeks merujuk kepada turutan_bintang_tujuh (0=Matahari ... 6=Marikh) bagi jam 6:00 pagi.",
+    "Isnin": 3,
+    "Selasa": 6,
+    "Rabu": 2,
+    "Khamis": 5,
+    "Jumaat": 1,
+    "Sabtu": 4
+  },
+  "hari_cahaya_bulanan": [
+    { "bulan": "Muharam", "bercahaya": [1, 7, 13, 19, 25], "kelam": [3, 16, 21] },
+    { "bulan": "Safar", "bercahaya": [2, 8, 14, 20, 26], "kelam": [4, 17, 24] },
+    { "bulan": "Rabiulawal", "bercahaya": [3, 9, 15, 21, 27], "kelam": [1, 12, 25] },
+    { "bulan": "Rabiulakhir", "bercahaya": [4, 10, 16, 22, 28], "kelam": [2, 13, 26] },
+    { "bulan": "Jamadilawal", "bercahaya": [5, 11, 17, 23, 29], "kelam": [5, 18, 27] },
+    { "bulan": "Jamadilakhir", "bercahaya": [6, 12, 18, 24, 30], "kelam": [6, 19, 28] },
+    { "bulan": "Rejab", "bercahaya": [1, 7, 13, 19, 25], "kelam": [7, 15, 22] },
+    { "bulan": "Syaaban", "bercahaya": [2, 8, 14, 20, 26], "kelam": [8, 16, 23] },
+    { "bulan": "Ramadan", "bercahaya": [3, 9, 15, 21, 27], "kelam": [9, 17, 24] },
+    { "bulan": "Syawal", "bercahaya": [4, 10, 16, 22, 28], "kelam": [10, 18, 25] },
+    { "bulan": "Zulkaedah", "bercahaya": [5, 11, 17, 23, 29], "kelam": [11, 19, 26] },
+    { "bulan": "Zulhijjah", "bercahaya": [6, 12, 18, 24, 30], "kelam": [12, 20, 27] }
+  ],
+  "hari_cahaya_nota": "Jadual hari bercahaya/kelam diringkaskan mengikut rujukan bulanan Hijriyah [perlu semakan manual jadual asal ms. 127–128 untuk angka tepat setiap bulan].",
+  "khadam_hari": [
+    { "hari": "Ahad", "bintang": "Matahari", "khadam_arab": "روقيائيل", "transliterasi": "Ruqya'il", "rujukan": "ms. 175" },
+    { "hari": "Isnin", "bintang": "Bulan", "khadam_arab": "جبرائيل", "transliterasi": "Jibra'il", "rujukan": "ms. 175" },
+    { "hari": "Selasa", "bintang": "Marikh", "khadam_arab": "سمسمائيل", "transliterasi": "Samsama'il", "rujukan": "ms. 175" },
+    { "hari": "Rabu", "bintang": "Utarid", "khadam_arab": "ميكائيل", "transliterasi": "Mika'il", "rujukan": "ms. 175" },
+    { "hari": "Khamis", "bintang": "Musytari", "khadam_arab": "صرفيائيل", "transliterasi": "Sarfaya'il", "rujukan": "ms. 175" },
+    { "hari": "Jumaat", "bintang": "Zuhrah", "khadam_arab": "عنيائيل", "transliterasi": "'Anya'il", "rujukan": "ms. 175" },
+    { "hari": "Sabtu", "bintang": "Zuhal", "khadam_arab": "كسفيائيل", "transliterasi": "Kasfaya'il", "rujukan": "ms. 175" }
+  ],
+  "wafak_jadual": [
+    {
+      "id": "wafak-3x3",
+      "tajuk": "Wafak Asas 3×3 (Buduh)",
+      "rujukan": "ms. 186",
+      "saiz": 3,
+      "catatan": "Jumlah setiap baris, lajur dan pepenjuru ialah 15. Disusun mengikut rajah nombor klasik.",
+      "sel": [
+        ["4", "9", "2"],
+        ["3", "5", "7"],
+        ["8", "1", "6"]
+      ]
+    },
+    {
+      "id": "wafak-4x4",
+      "tajuk": "Wafak 4×4 (Asas Empat)",
+      "rujukan": "ms. 75, 110 & 136",
+      "saiz": 4,
+      "catatan": "Struktur petak 4×4 klasik (jumlah setiap baris/lajur = 34). Bagi lafaz tepi pada imbasan asal ms. 75/110/136 [perlu semakan manual].",
+      "sel": [
+        ["1", "14", "15", "4"],
+        ["12", "7", "6", "9"],
+        ["8", "11", "10", "5"],
+        ["13", "2", "3", "16"]
+      ]
+    },
+    {
+      "id": "wafak-salam-5x5",
+      "tajuk": "Wafak Lafaz Surah Yasin (Ayat 58)",
+      "rujukan": "ms. 178",
+      "saiz": 5,
+      "catatan": "Ayat al-Quran yang mulia: 'Salam sejahtera daripada Tuhan Yang Maha Penyayang'. Disusun secara kanan-ke-kiri (RTL) sebagai rujukan bacaan.",
+      "sel": [
+        ["سَلَامٌ", "قَوْلًا", "مِنْ", "رَبٍّ", "رَحِيمٍ"],
+        ["رَحِيمٍ", "سَلَامٌ", "قَوْلًا", "مِنْ", "رَبٍّ"],
+        ["رَبٍّ", "رَحِيمٍ", "سَلَامٌ", "قَوْلًا", "مِنْ"],
+        ["مِنْ", "رَبٍّ", "رَحِيمٍ", "سَلَامٌ", "قَوْلًا"],
+        ["قَوْلًا", "مِنْ", "رَبٍّ", "رَحِيمٍ", "سَلَامٌ"]
+      ]
+    },
+    {
+      "id": "wafak-imbasan-lama",
+      "tajuk": "Rujukan Rajah Imbasan Klasik",
+      "rujukan": "ms. 181 & ms. 191",
+      "saiz": 3,
+      "catatan": "Rajah asal pada ms. 181 dan ms. 191 berbentuk tulisan tangan/imbasan lama yang kurang jelas — [perlu semakan manual] terhadap naskhah cetak asal.",
+      "sel": [
+        ["?", "?", "?"],
+        ["?", "مرجع", "?"],
+        ["?", "?", "?"]
+      ]
+    }
+  ],
+  "rujukan_bab": [
+    {
+      "id": "basmalah",
+      "tajuk": "Khasiat Basmalah",
+      "rujukan": "Bab Awal",
+      "arab": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "terjemahan": "Dengan nama Allah, Yang Maha Pemurah, lagi Maha Mengasihani.",
+      "huraian": "Digalakkan memulakan setiap amal kebaikan, pekerjaan dan doa dengan Basmalah bagi memohon keberkatan serta ketenangan hati."
+    },
+    {
+      "id": "al-fatihah",
+      "tajuk": "Surah Al-Fatihah & Adab Berdoa",
+      "rujukan": "Bab Surah Mulia",
+      "arab": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+      "terjemahan": "Segala puji tertentu bagi Allah, Tuhan yang memelihara dan mentadbirkan sekalian alam.",
+      "huraian": "Kitab Pati Rahsia menekankan adab berdoa dengan memulakan pujian kepada Allah, berselawat ke atas Nabi Muhammad SAW, merendahkan hati dan yakin terhadap ketentuan-Nya."
+    },
+    {
+      "id": "muawwidzat",
+      "tajuk": "Surah Al-Ikhlas, Al-Falaq & An-Nas",
+      "rujukan": "Bab Pelindung",
+      "arab": "قُلْ هُوَ اللَّهُ أَحَدٌ",
+      "terjemahan": "Katakanlah (wahai Muhammad): (Tuhanku) ialah Allah Yang Maha Esa.",
+      "huraian": "Amalan tiga Qul sebagai benteng rohani harian sebelum tidur serta pada waktu pagi dan petang."
+    },
+    {
+      "id": "ayat-kursi",
+      "tajuk": "Ayat Kursi (Surah Al-Baqarah: 255)",
+      "rujukan": "Bab Ayat Agung",
+      "arab": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
+      "terjemahan": "Allah, tiada Tuhan (yang berhak disembah) melainkan Dia, Yang Tetap Hidup, Yang Kekal selama-lamanya mentadbirkan sekalian makhluk-Nya.",
+      "huraian": "Antara ayat paling utama yang dihuraikan dalam Pati Rahsia untuk ketenangan jiwa, perlindungan diri dan keberkatan selepas solat fardu."
+    },
+    {
+      "id": "asmaul-husna",
+      "tajuk": "Zikir Asmaul Husna (Al-Mughni, Ar-Razzaq, Al-Fattah, Al-Latif)",
+      "rujukan": "Bab Asmaul Husna (ms. 75 & 87)",
+      "arab": "يَا فَتَّاحُ يَا رَزَّاقُ يَا مُغْنِي يَا لَطِيفُ",
+      "terjemahan": "Wahai Tuhan Yang Maha Pembuka, Maha Pemberi Rezeki, Maha Pemberi Kekayaan, dan Maha Lembut.",
+      "huraian": "Zikir pilihan bagi memohon kelapangan rezeki, kemudahan urusan serta kelembutan hati dalam menempuh cabaran hidup."
+    },
+    {
+      "id": "ayat-lima-tujuh",
+      "tajuk": "Ayat Lima, Ayat Tujuh & Ayat Lima Belas",
+      "rujukan": "Bab Himpunan Ayat",
+      "arab": "سَلَامٌ قَوْلًا مِنْ رَبٍّ رَحِيمٍ",
+      "terjemahan": "Salam sejahtera (ucapan) daripada Tuhan Yang Maha Penyayang. (Yasin: 58)",
+      "huraian": "Himpunan ayat al-Quran terpilih dalam tradisi ulama Nusantara sebagai doa keselamatan dan keteguhan hati. Semak susunan lengkap terus daripada mushaf al-Quran [perlu semakan manual untuk salinan teks penuh ms. kitab]."
+    },
+    {
+      "id": "hizbul-bahri",
+      "tajuk": "Hizbul Bahri & Rijalul Ghaib",
+      "rujukan": "Bab Doa & Arah",
+      "arab": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+      "terjemahan": "Cukuplah Allah menjadi penolong kami dan Allah adalah sebaik-baik pelindung.",
+      "huraian": "Rujukan klasik tentang doa musafir dan adab memilih arah perjalanan. Sebahagian lafaz doa panjang pada halaman imbasan lama perlu disemak bersama guru bertauliah [perlu semakan manual]."
+    },
+    {
+      "id": "rasi-info",
+      "tajuk": "Kaedah Rasi Lelaki & Perempuan (Baki 8 & 9)",
+      "rujukan": "ms. 179",
+      "arab": "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا",
+      "terjemahan": "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untuk kamu pasangan-pasangan dari jenis kamu sendiri.",
+      "huraian": "Kalkulator terbina dalam modul ini mengira jumlah Abjad Hijaiyah nama + nama ibu dan memaparkan baki bahagi 8 (keserasian rumah tangga) serta baki bahagi 9 sebagai rujukan adat lama."
+    }
+  ]
+}

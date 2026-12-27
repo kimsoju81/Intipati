@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "sumber": "Kitab Primbon Atassadhur Adammakna (Sambetanipun Betaljemur)",
+    "bahasa_asal": "Jawa",
+    "bahasa_sasaran": "Melayu Moden",
+    "penerbit_asal": "Soemodidjojo Maha Dewa, Yogyakarta (Serie Adammakna Jilid 10)",
+    "nota": "Semua istilah tradisional Jawa/Kawi diterjemahkan ke Bahasa Melayu moden dengan mengekalkan istilah asal dalam tanda kurung sebagai rujukan warisan budaya."
+  },
+  "neptu_hari": {
+    "Ahad": 5,
+    "Isnin": 4,
+    "Selasa": 3,
+    "Rabu": 7,
+    "Khamis": 8,
+    "Jumaat": 6,
+    "Sabtu": 9
+  },
+  "neptu_pasaran": {
+    "Legi": 5,
+    "Pahing": 9,
+    "Pon": 7,
+    "Wage": 4,
+    "Kliwon": 8
+  },
+  "jodoh_mod_8": [
+    {
+      "baki": 1,
+      "nama": "Pegat",
+      "maksud": "Berpisah / Rawan Perceraian",
+      "huraian": "Berdepan ujian ekonomi, komunikasi atau kecurangan yang rawan membawa kepada perceraian. Dijadikan peringatan supaya pasangan memperkukuh kesabaran, kejujuran dan musyawarah."
+    },
+    {
+      "baki": 2,
+      "nama": "Ratu",
+      "maksud": "Dihormati & Bahagia",
+      "huraian": "Pasangan berpotensi hidup rukun, bahagia, saling menghargai dan dihormati oleh masyarakat sekeliling."
+    },
+    {
+      "baki": 3,
+      "nama": "Jodoh",
+      "maksud": "Harmonis & Kekal Hingga Tua",
+      "huraian": "Mempunyai keserasian semula jadi dalam menerima kelebihan dan kekurangan masing-masing sehingga kekal hingga ke hari tua."
+    },
+    {
+      "baki": 4,
+      "nama": "Topo",
+      "maksud": "Susah di Awal, Bahagia Kemudian",
+      "huraian": "Permulaan perkahwinan menuntut pengorbanan dan ketabahan, namun apabila sudah stabil akan dikurniakan kebahagiaan dan ketenangan."
+    },
+    {
+      "baki": 5,
+      "nama": "Tinari",
+      "maksud": "Mudah Rezeki & Bahagia",
+      "huraian": "Pasangan diharap menemui kebahagiaan, kelapangan rezeki serta sokongan yang baik dalam mengurus kehidupan."
+    },
+    {
+      "baki": 6,
+      "nama": "Padu",
+      "maksud": "Sering Bertengkar (Tidak Bercerai)",
+      "huraian": "Sering bertengkar dalam hal harian tetapi lazimnya tidak sampai bercerai; memerlukan sifat berlapang dada dan saling memaafkan."
+    },
+    {
+      "baki": 7,
+      "nama": "Sujanan",
+      "maksud": "Rawan Ketidaksetiaan / Kecurangan",
+      "huraian": "Sering bertengkar, kurang harmoni dan rawan ketidaksetiaan atau kecurangan. Jagalah kepercayaan, kejujuran serta batasan pergaulan."
+    },
+    {
+      "baki": 0,
+      "nama": "Pesthi",
+      "maksud": "Rukun, Tenang & Damai (Baki 8/0)",
+      "huraian": "Melambangkan rumah tangga yang rukun, tenang dan damai hingga ke hari tua walaupun berdepan pelbagai cabaran."
+    }
+  ],
+  "palintangan_12": [
+    { "neptu": 7, "lintang": "Mijan", "lambang": "Neraca (Timbangan)", "huraian": "Melambangkan keseimbangan dan pertimbangan; perlu adil dalam setiap keputusan serta menjaga ketenangan." },
+    { "neptu": 8, "lintang": "Ngakarad", "lambang": "Kala (Kala Jengking)", "huraian": "Memiliki keteguhan hati dan keberanian; kawal emosi supaya tidak terlalu keras dalam pergaulan." },
+    { "neptu": 9, "lintang": "Kus", "lambang": "Panah", "huraian": "Tumpuan tajam terhadap cita-cita, lincah dan suka meneroka pengalaman baharu." },
+    { "neptu": 10, "lintang": "Jadiyun", "lambang": "Kambing", "huraian": "Gigih mendaki matlamat, sabar bekerja dan menyukai aturan yang jelas." },
+    { "neptu": 11, "lintang": "Daliyun", "lambang": "Timba", "huraian": "Gemar membantu, berfikiran terbuka dan mudah menyesuaikan diri dalam suasana masyarakat." },
+    { "neptu": 12, "lintang": "Kuda", "lambang": "Kuda", "huraian": "Tangkas, rajin bergerak dan bersemangat tinggi dalam mengejar rezeki serta tanggungjawab." },
+    { "neptu": 13, "lintang": "Kamlun", "lambang": "Pemikul", "huraian": "Berupaya menanggung amanah besar, setia dan disenangi oleh kenalan." },
+    { "neptu": 14, "lintang": "Sur", "lambang": "Lembu", "huraian": "Tabah, tenang, kuat bekerja dan menghargai kestabilan rumah tangga." },
+    { "neptu": 15, "lintang": "Djud / Kud", "lambang": "Ikan", "huraian": "Berjiwa lembut, berwawasan dan bijak membaca keadaan sekeliling." },
+    { "neptu": 16, "lintang": "Surtan", "lambang": "Ketam", "huraian": "Melindungi keluarga dengan penuh kasih, peka dan memiliki gerak hati yang baik." },
+    { "neptu": 17, "lintang": "Kasad", "lambang": "Singa", "huraian": "Berwibawa, pemurah dan berpotensi menjadi pemimpin yang dihormati." },
+    { "neptu": 18, "lintang": "Sambulah", "lambang": "Mayang", "huraian": "Tinggi cita-cita, teliti dalam merancang dan mudah menyatukan pelbagai pihak." }
+  ],
+  "panduan_hari_baik": {
+    "pindah_rumah": "Pilih hari berneptu seimbang (10, 12, 14, 16) dan elakkan tergesa-gesa; mulakan dengan doa kesyukuran serta menjaga adab jiran.",
+    "berniaga": "Neptu 11, 13, 14, 15, 16 dan 17 sering dianggap baik sebagai simbol kelancaran urusan dan rezeki.",
+    "majlis_akad": "Neptu 12, 14, 16 dan 18 digemari dalam tradisi Nusantara kerana melambangkan kemantapan dan keharmonian."
+  },
+  "bab_kitab_melayu": [
+    {
+      "id": "purwaka",
+      "tajuk": "Purwaka (Kata Pengantar & Kebijaksanaan Menimbang Ilmu)",
+      "ringkasan": "Pesanan agar tidak tergesa-gesa percaya hanya kerana cerita turun-temurun, sebaliknya menimbang setiap ilmu dengan akal sihat dan budi pekerti.",
+      "isi": "Dalam mukadimah kitab Atassadhur Adammakna, dicatatkan enam pedoman kebijaksanaan klasik: jangan mudah percaya semata-mata kerana kebiasaan, khabar angin, tulisan semata, anggapan sendiri, rasa kagum terhadap tokoh, atau ikut-ikutan tanpa menyelidik kebenaran dan manfaatnya."
+    },
+    {
+      "id": "wirid-maklumat-jati",
+      "tajuk": "Wirid Maklumat Jati (8 Ajaran Kesedaran Diri)",
+      "ringkasan": "Lapan ajaran tentang mengenali asal usul, sifat diri, tujuan hidup, dan kesatuan budi.",
+      "isi": "Terdiri daripada lapan bahagian klasik: (1) Wirayat Jati — pesanan awal tentang asal kejadian; (2) Laksita Jati — panduan langkah kehidupan; (3) Panunggal Jati — penyatuan niat dan perbuatan; (4) Karana Jati — sebab dan hikmah kejadian; (5) Purba Jati — kesedaran terhadap asas permulaan; (6) Saloka Jati — kiasan dan perumpamaan kebijaksanaan; (7) Sasmita Jati — membaca isyarat serta tanda alam secara bijaksana; (8) Wasana Jati — tujuan akhir pengabdian dan ketenangan jiwa."
+    },
+    {
+      "id": "aji-pameleng-panunggal",
+      "tajuk": "Aji Pameleng & Aji Panunggal (Pengawalan Nafas & Indera)",
+      "ringkasan": "Latihan penumpuan minda, ketenangan pernafasan dan kawalan pancaindera.",
+      "isi": "Aji Pameleng membincangkan seni menenangkan fikiran (samadi) melalui pernafasan yang teratur supaya hati tidak mudah goyah oleh emosi. Aji Panunggal pula menghuraikan pengawalan pancaindera agar penglihatan, pendengaran, tutur kata dan gerak hati sentiasa selaras dengan nilai kebaikan."
+    },
+    {
+      "id": "wirid-maladihening",
+      "tajuk": "Wirid Maladihening (Wasiat Ketenangan Batin)",
+      "ringkasan": "Nasihat kepimpinan dan keheningan jiwa yang dinisbahkan kepada warisan Mataram.",
+      "isi": "Mengajak setiap insan menjaga kejernihan hati (hening), mengutamakan kebijaksanaan mengatasi kemarahan, serta membuat keputusan penting ketika fikiran benar-benar tenang."
+    },
+    {
+      "id": "katrangan-laku",
+      "tajuk": "Katrangan (Maksud Istilah Disiplin Diri Tradisional)",
+      "ringkasan": "Penerangan Bahasa Melayu bagi istilah klasik Jawa yang kerap disebut dalam kitab.",
+      "isi": "Mutih — mengawal selera dengan makan makanan ringkas tanpa perasa berlebihan; Pati geni — berdiam diri di tempat tenang tanpa gangguan cahaya dan kesibukan; Nglowong — mengurangkan makan dan minum untuk melatih kesabaran; Ngebleng — latihan menahan hawa nafsu dalam tempoh tertentu; Laku melek — berjaga malam untuk muhasabah dan menumpukan doa."
+    },
+    {
+      "id": "primbon-kidung",
+      "tajuk": "Primbon Kidung 1–12 (Himpunan Nasihat Puisi Klasik)",
+      "ringkasan": "Dua belas tema kidung kebijaksanaan dalam warisan Atassadhur.",
+      "isi": "Meliputi 12 tema utama: Suksmawedha (ilmu jiwa), Darmawedha (tanggungjawab dan budi), Mantrawedha (kekuatan doa dan ucapan baik), Japawedha (penghayatan zikir), Jiwawedha (penjagaan batin), Reksawedha (pemeliharaan diri), Yogawedha (keseimbangan hidup), Warawedha (kemuliaan akhlak), Setyawedha (kesetiaan dan amanah), Ajiwedha (kebijaksanaan bertindak), Saktiwedha (kekuatan tekad), dan Bagyawedha (jalan meraih ketenangan dan kebahagiaan)."
+    },
+    {
+      "id": "rajah-mantra",
+      "tajuk": "Rajah Mantra (Nota Sejarah)",
+      "ringkasan": "Sebahagian rajah lama berbentuk lakaran imbasan tradisional.",
+      "isi": "Halaman rajah dalam naskhah asal memuatkan simbol lakaran klasik Jawa yang sebahagiannya kabur dan sukar dipastikan butirannya [perlu semakan manual]. Aplikasi ini menyimpannya sebagai catatan sejarah sahaja tanpa mengubah atau mereka-reka simbol asal."
+    },
+    {
+      "id": "doa-sunan-kalijaga",
+      "tajuk": "Doa-doa Puji Sunan Kalijaga, Anggayuh Daya & Aji Padmawara",
+      "ringkasan": "Untaian nasihat kerohanian dan harapan keselamatan warisan Nusantara.",
+      "isi": "Himpunan puji dan permohonan keselamatan, keteguhan budi serta semangat menabur bakti kepada sesama manusia. Disajikan dalam semangat penghargaan budaya dan kesedaran moral."
+    },
+    {
+      "id": "catur-yoga",
+      "tajuk": "Catur Yoga (Empat Zaman / Kitaran Perubahan)",
+      "ringkasan": "Gambaran falsafah empat fasa perkembangan akhlak dan masyarakat.",
+      "isi": "Mencakupi empat era kiasan: (1) Kretayoga — zaman kejujuran dan keluhuran budi; (2) Tirtayoga — zaman penyesuaian dan usaha memelihara nilai; (3) Dwaparayoga — zaman persaingan antara kebaikan dan kepentingan diri; (4) Kaliyoga — zaman penuh perubahan pantas yang menuntut keteguhan ilmu, amanah dan kebijaksanaan."
+    }
+  ]
+}

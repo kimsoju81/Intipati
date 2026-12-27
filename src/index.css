@@ -1,0 +1,211 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-arabic: "Amiri", "Traditional Arabic", "Scheherazade New", serif;
+
+  /* Skala tipografi global (+1px berbanding piawai Tailwind) */
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: calc(1.0625 / 0.8125);
+  --text-sm: 0.9375rem;
+  --text-sm--line-height: calc(1.3125 / 0.9375);
+  --text-base: 1.0625rem;
+  --text-base--line-height: calc(1.5625 / 1.0625);
+  --text-lg: 1.1875rem;
+  --text-lg--line-height: calc(1.8125 / 1.1875);
+  --text-xl: 1.3125rem;
+  --text-xl--line-height: calc(1.8125 / 1.3125);
+  --text-2xl: 1.5625rem;
+  --text-2xl--line-height: calc(2.0625 / 1.5625);
+  --text-3xl: 1.9375rem;
+  --text-3xl--line-height: calc(2.3125 / 1.9375);
+  --text-4xl: 2.3125rem;
+  --text-4xl--line-height: calc(2.5625 / 2.3125);
+  --text-5xl: 3.0625rem;
+  --text-5xl--line-height: 1;
+  --text-6xl: 3.8125rem;
+  --text-6xl--line-height: 1;
+
+  /* Palet Gen Z Minimalis */
+  --color-cream: #faf9f6;
+  --color-charcoal: #1e293b;
+  --color-lavender-50: #f5f3ff;
+  --color-lavender-100: #ede9fe;
+  --color-lavender-200: #ddd6fe;
+  --color-lavender-300: #c4b5fd;
+  --color-lavender-400: #a78bfa;
+  --color-lavender-500: #8b5cf6;
+  --color-lavender-600: #7c3aed;
+
+  --color-sage-50: #ecfdf5;
+  --color-sage-100: #d1fae5;
+  --color-sage-200: #a7f3d0;
+  --color-sage-300: #6ee7b7;
+  --color-sage-400: #34d399;
+  --color-sage-500: #10b981;
+  --color-sage-700: #047857;
+
+  --color-peach-50: #fff7ed;
+  --color-peach-100: #ffedd5;
+  --color-peach-200: #fed7aa;
+  --color-peach-300: #fdba74;
+  --color-peach-400: #fb923c;
+  --color-peach-600: #ea580c;
+
+  /* Palet sedia ada untuk keserasian modul dalaman */
+  --color-navy-950: #0f172a;
+  --color-navy-900: #1e293b;
+  --color-navy-800: #293548;
+  --color-navy-700: #334155;
+  --color-navy-600: #475569;
+
+  --color-gold-600: #7c3aed;
+  --color-gold-500: #a78bfa;
+  --color-gold-400: #a78bfa;
+  --color-gold-300: #ddd6fe;
+  --color-gold-100: #ede9fe;
+  --color-gold-50: #f5f3ff;
+
+  --color-surface: #faf9f6;
+  --color-surface-card: #ffffff;
+  --color-surface-muted: #f3f1ec;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #faf9f6;
+    color: #1e293b;
+    font-size: 17px;
+  }
+
+  .dark body {
+    background-color: #0f172a;
+    color: #f1f5f9;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+}
+
+/* Pelarasan global +1px untuk kelas saiz piksel tersuai */
+.text-\[9px\] {
+  font-size: 10px;
+}
+.text-\[10px\] {
+  font-size: 11px;
+}
+.text-\[11px\] {
+  font-size: 12px;
+}
+.text-\[26px\] {
+  font-size: 27px;
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+  line-height: 2.05;
+  letter-spacing: 0;
+}
+
+.glass-card {
+  background-color: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(30, 41, 59, 0.08);
+}
+
+.dark .glass-card {
+  background-color: rgba(30, 41, 59, 0.72);
+  border: 1px solid rgba(226, 232, 240, 0.12);
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes sheet-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes drawer-in-right {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-sheet-up {
+  animation: sheet-up 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-drawer-right {
+  animation: drawer-in-right 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-fade-in {
+  animation: fade-in 0.2s ease-out;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #1e293b !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-break-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .print-container {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}

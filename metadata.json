@@ -1,0 +1,8 @@
+{
+  "name": "Intipati",
+  "description": "Kalkulator dan sistem analisis potensi diri, kewangan, kerjaya, rumah, kenderaan, telefon, Kitab Pati Rahsia, dan Primbon Nusantara secara luar talian dalam Bahasa Melayu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
