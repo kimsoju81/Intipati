@@ -79,7 +79,7 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq imagemagick
 
-          mkdir -p "$GITHUB_WORKSPACE/twa-project/app/src/main/java/org/intipati/app" "$GITHUB_WORKSPACE/twa-project/app/src/main/res/values" "$GITHUB_WORKSPACE/twa-project/app/src/main/res/drawable"
+          mkdir -p "$GITHUB_WORKSPACE/twa-project/app/src/main/java/org/intipati/app" "$GITHUB_WORKSPACE/twa-project/app/src/main/res/values"
           cd "$GITHUB_WORKSPACE/twa-project"
           export ANDROID_HOME="$HOME/android-sdk"
           printf "sdk.dir=%s\n" "$ANDROID_HOME" > local.properties
@@ -127,27 +127,19 @@ jobs:
 
           printf "<resources>\n    <string name=\"app_name\">Intipati</string>\n</resources>\n" > app/src/main/res/values/strings.xml
 
-          # Sediakan ikon aplikasi daripada favicon.ico (fallback ke fail ikon sedia ada jika tiada)
-          ICON_SRC="$GITHUB_WORKSPACE/favicon.ico"
-          if [ ! -f "$ICON_SRC" ]; then
-            for candidate in "$GITHUB_WORKSPACE/Kanvas_Lukis_Baharu.png" "$GITHUB_WORKSPACE/icon.png" "$GITHUB_WORKSPACE/pwa-512x512.png"; do
-              if [ -f "$candidate" ]; then
-                ICON_SRC="$candidate"
-                break
-              fi
-            done
-          fi
+          # Semak ikon sedia ada dalam repositori; jika tiada, jana ikon sementara
+          ICON_SRC=""
+          for candidate in "$GITHUB_WORKSPACE/Kanvas_Lukis_Baharu.png" "$GITHUB_WORKSPACE/icon.png" "$GITHUB_WORKSPACE/pwa-512x512.png"; do
+            if [ -f "$candidate" ]; then
+              ICON_SRC="$candidate"
+              break
+            fi
+          done
 
-          if [ ! -f "$ICON_SRC" ]; then
-            echo "Tiada fail favicon.ico atau ikon dijumpai. Menjana ikon sementara..."
+          if [ -z "$ICON_SRC" ]; then
+            echo "Tiada fail ikon dijumpai. Menjana ikon sementara untuk Intipati..."
             ICON_SRC="$GITHUB_WORKSPACE/intipati_default_icon.png"
             convert -size 512x512 xc:"#A78BFA" -gravity center -fill "#FFFFFF" -pointsize 280 -annotate 0 "I" "$ICON_SRC"
-          fi
-
-          # Tukar favicon.ico kepada PNG resolusi tinggi dahulu untuk elak isu multi-frame .ico
-          if [[ "$ICON_SRC" == *.ico ]]; then
-            convert "${ICON_SRC}[0]" -alpha on "$GITHUB_WORKSPACE/icon_resolved.png" || convert "$ICON_SRC" -flatten "$GITHUB_WORKSPACE/icon_resolved.png"
-            ICON_SRC="$GITHUB_WORKSPACE/icon_resolved.png"
           fi
 
           declare -A SIZES=(
@@ -166,86 +158,7 @@ jobs:
             cp "$dir/ic_launcher.png" "$dir/ic_launcher_round.png"
           done
 
-          # Sediakan Splash Screen daripada 1798513428141.jpg
-          SPLASH_SRC="$GITHUB_WORKSPACE/1798513428141.jpg"
-          if [ -f "$SPLASH_SRC" ]; then
-            cp "$SPLASH_SRC" app/src/main/res/drawable/splash_screen.jpg
-            HAS_SPLASH="true"
-          else
-            echo "Amaran: Fail $SPLASH_SRC tidak dijumpai! Menggunakan warna latar sahaja untuk splash screen."
-            HAS_SPLASH="false"
-          fi
-
-          cat <<EOF > app/src/main/AndroidManifest.xml
-          <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-              <uses-permission android:name="android.permission.INTERNET" />
-              <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-              <application
-                  android:allowBackup="true"
-                  android:icon="@mipmap/ic_launcher"
-                  android:roundIcon="@mipmap/ic_launcher_round"
-                  android:label="@string/app_name"
-                  android:supportsRtl="true"
-                  android:usesCleartextTraffic="true"
-                  android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar">
-                  <activity android:name=".SplashActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden">
-                      <intent-filter>
-                          <action android:name="android.intent.action.MAIN" />
-                          <category android:name="android.intent.category.LAUNCHER" />
-                      </intent-filter>
-                  </activity>
-                  <activity android:name=".MainActivity" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
-              </application>
-          </manifest>
-          EOF
-
-          if [ "$HAS_SPLASH" = "true" ]; then
-            cat <<EOF > app/src/main/java/org/intipati/app/SplashActivity.java
-          package org.intipati.app;
-
-          import android.app.Activity;
-          import android.content.Intent;
-          import android.graphics.Color;
-          import android.os.Bundle;
-          import android.os.Handler;
-          import android.os.Looper;
-          import android.widget.ImageView;
-
-          public class SplashActivity extends Activity {
-              @Override
-              protected void onCreate(Bundle savedInstanceState) {
-                  super.onCreate(savedInstanceState);
-                  ImageView imageView = new ImageView(this);
-                  imageView.setBackgroundColor(Color.parseColor("#FAF9F6"));
-                  imageView.setScaleType(ImageView.ScaleType.CENTER_CROP);
-                  imageView.setImageResource(R.drawable.splash_screen);
-                  setContentView(imageView);
-
-                  new Handler(Looper.getMainLooper()).postDelayed(() -> {
-                      startActivity(new Intent(SplashActivity.this, MainActivity.class));
-                      finish();
-                  }, 2000);
-              }
-          }
-          EOF
-          else
-            cat <<EOF > app/src/main/java/org/intipati/app/SplashActivity.java
-          package org.intipati.app;
-
-          import android.app.Activity;
-          import android.content.Intent;
-          import android.os.Bundle;
-
-          public class SplashActivity extends Activity {
-              @Override
-              protected void onCreate(Bundle savedInstanceState) {
-                  super.onCreate(savedInstanceState);
-                  startActivity(new Intent(SplashActivity.this, MainActivity.class));
-                  finish();
-              }
-          }
-          EOF
-          fi
+          printf "<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\">\n    <uses-permission android:name=\"android.permission.INTERNET\" />\n    <uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\" />\n    <application\n        android:allowBackup=\"true\"\n        android:icon=\"@mipmap/ic_launcher\"\n        android:roundIcon=\"@mipmap/ic_launcher_round\"\n        android:label=\"@string/app_name\"\n        android:supportsRtl=\"true\"\n        android:usesCleartextTraffic=\"true\"\n        android:theme=\"@android:style/Theme.DeviceDefault.Light.NoActionBar\">\n        <activity android:name=\".MainActivity\" android:exported=\"true\" android:configChanges=\"orientation|screenSize|keyboardHidden\">\n            <intent-filter>\n                <action android:name=\"android.intent.action.MAIN\" />\n                <category android:name=\"android.intent.category.LAUNCHER\" />\n            </intent-filter>\n        </activity>\n    </application>\n</manifest>\n" > app/src/main/AndroidManifest.xml
 
           cat <<EOF > app/src/main/java/org/intipati/app/MainActivity.java
           package org.intipati.app;
