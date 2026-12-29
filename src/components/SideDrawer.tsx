@@ -7,9 +7,11 @@ import {
   ScrollText,
   Sparkles,
   Star,
+  StickyNote,
   Sun,
   X,
 } from 'lucide-react';
+import { PWAInstallButton } from './PWAInstallButton';
 
 export type AppView =
   | 'home'
@@ -28,6 +30,7 @@ interface SideDrawerProps {
   onClose: () => void;
   onNavigate: (view: AppView) => void;
   onToggleDark: () => void;
+  onOpenNotes: () => void;
 }
 
 const MENU_ITEMS: Array<{
@@ -88,6 +91,7 @@ export function SideDrawer({
   onClose,
   onNavigate,
   onToggleDark,
+  onOpenNotes,
 }: SideDrawerProps) {
   if (!open) return null;
 
@@ -202,6 +206,20 @@ export function SideDrawer({
         </div>
 
         <div className="p-4 border-t border-slate-200/70 dark:border-slate-800 pb-safe space-y-2">
+          <PWAInstallButton variant="drawer" onInstalled={onClose} />
+          <button
+            type="button"
+            onClick={() => {
+              onClose();
+              onOpenNotes();
+            }}
+            className="w-full min-h-[44px] px-3.5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 flex items-center justify-between text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors"
+          >
+            <span className="flex items-center gap-2">
+              <StickyNote className="w-4 h-4 text-sage-500" />
+              Nota &amp; Data Luar Talian
+            </span>
+          </button>
           <button
             type="button"
             onClick={onToggleDark}

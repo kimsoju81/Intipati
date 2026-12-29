@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowLeft, Menu, Moon, Sparkles, Sun } from 'lucide-react';
+import { ArrowLeft, Menu, Moon, Sun } from 'lucide-react';
 import {
   calculatePyramid,
   getStatusWang,
@@ -32,6 +32,16 @@ import { MatrixDestinySection } from './components/MatrixDestinySection';
 import { PatiRahsiaSection } from './components/PatiRahsiaSection';
 import { ZodiakSection } from './components/ZodiakSection';
 import { PerpustakaanSection } from './components/PerpustakaanSection';
+import { PWAInstallButton } from './components/PWAInstallButton';
+import { OfflineNotesModal } from './components/OfflineNotesModal';
+import { SplashScreen } from './components/SplashScreen';
+import { listOfflineNotes, saveOfflineNote } from './utils/indexedDb';
+import {
+  initPWAServiceWorker,
+  postWidgetSummary,
+  requestBackgroundSync,
+  useOnlineStatus,
+} from './utils/pwa';
 
 const STORAGE_DARK_KEY = 'intipati_dark_mode_v1';
 const STORAGE_HISTORY_KEY = 'intipati_history_v1';
@@ -115,8 +125,175 @@ export default function App() {
   const [targetYear, setTargetYear] = useState<number>(2026);
   const [history, setHistory] = useState<SavedResultRecord[]>(loadHistory);
   const [toast, setToast] = useState<string | null>(null);
+  const [notesModalOpen, setNotesModalOpen] = useState(false);
+  const [noteDraftTitle, setNoteDraftTitle] = useState('');
+  const [noteDraftContent, setNoteDraftContent] = useState('');
+  const isOnline = useOnlineStatus();
 
   const showToast = (message: string) => setToast(message);
+
+  // Inisialisasi Service Worker PWA, cache JSON luar talian & pengendali pelancaran (launch params)
+  useEffect(() => {
+    const cleanupSW = initPWAServiceWorker({
+      onOfflineReady: () => {
+        showToast('Intipati sedia digunakan 100% luar talian.');
+      },
+      onNeedRefresh: () => {
+        showToast('Versi baharu tersedia — muat semula untuk kemas kini.');
+      },
+    });
+
+    const handleSwMessage = (event: MessageEvent) => {
+      const msg = event.data as { type?: string; count?: number } | null;
+      if (msg?.type === 'SYNC_COMPLETED') {
+        showToast(`Penyelarasan latar belakang selesai (${msg.count ?? 0} rekod).`);
+      } else if (msg?.type === 'OFFLINE_CACHE_WARMED') {
+        showToast('Semua fail JSON luar talian telah disimpan dalam peranti.');
+      }
+    };
+
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.addEventListener('message', handleSwMessage);
+    }
+
+    // Kendali parameter URL (shortcuts, share_target, note_taking, protocol_handlers)
+    const params = new URLSearchParams(window.location.search);
+    const modeParam = params.get('mode');
+    if (modeParam === 'seorang' || modeParam === 'pasangan' || modeParam === 'peristiwa') {
+      setMode(modeParam);
+    }
+    const viewParam = params.get('view');
+    const validViews: AppView[] = [
+      'home',
+      'result',
+      'primbon',
+      'matrix',
+      'pati',
+      'metafizik',
+      'zodiak',
+      'perpustakaan',
+    ];
+    if (viewParam && validViews.includes(viewParam as AppView)) {
+      setView(viewParam as AppView);
+    }
+
+    const actionParam = params.get('action');
+    if (actionParam === 'new-note') {
+      setNoteDraftTitle('');
+      setNoteDraftContent('');
+      setNotesModalOpen(true);
+    } else if (actionParam === 'share') {
+      const sharedTitle = params.get('title') || 'Kongsi ke Intipati';
+      const sharedParts = [params.get('text'), params.get('url')].filter(Boolean);
+      setNoteDraftTitle(sharedTitle);
+      setNoteDraftContent(sharedParts.join('\n'));
+      setNotesModalOpen(true);
+    }
+
+    const protocolParam = params.get('protocol');
+    if (protocolParam) {
+      const cleaned = protocolParam.replace(/^web\+intipati:\/?\/?/i, '').toLowerCase();
+      if (validViews.includes(cleaned as AppView)) {
+        setView(cleaned as AppView);
+      } else if (cleaned === 'seorang' || cleaned === 'pasangan' || cleaned === 'peristiwa') {
+        setMode(cleaned);
+      } else if (cleaned === 'nota' || cleaned === 'note') {
+        setNotesModalOpen(true);
+      }
+    }
+
+    // Kendali file_handlers (.json / .intipati) melalui Launch Queue API
+    const win = window as unknown as {
+      launchQueue?: {
+        setConsumer: (
+          consumer: (launchParams: {
+            files?: Array<{ getFile: () => Promise<File> }>;
+          }) => void,
+        ) => void;
+      };
+    };
+    if (win.launchQueue) {
+      win.launchQueue.setConsumer(async (launchParams) => {
+        const files = launchParams.files;
+        if (!files || files.length === 0) return;
+        try {
+          const file = await files[0].getFile();
+          const text = await file.text();
+          const parsed = JSON.parse(text) as {
+            history?: SavedResultRecord[];
+            notes?: Array<{ title?: string; content?: string }>;
+          };
+          if (Array.isArray(parsed.history) && parsed.history.length > 0) {
+            setHistory((prev) => {
+              const merged = [...parsed.history!, ...prev].slice(0, 20);
+              try {
+                localStorage.setItem(STORAGE_HISTORY_KEY, JSON.stringify(merged));
+              } catch {
+                // Abaikan
+              }
+              return merged;
+            });
+          }
+          if (Array.isArray(parsed.notes)) {
+            for (const n of parsed.notes) {
+              if (!n.content) continue;
+              const now = new Date().toISOString();
+              await saveOfflineNote({
+                id: `${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+                title: n.title || file.name,
+                content: n.content,
+                createdAt: now,
+                updatedAt: now,
+                source: 'import',
+              });
+            }
+          }
+          if (!Array.isArray(parsed.history) && !Array.isArray(parsed.notes)) {
+            setNoteDraftTitle(file.name);
+            setNoteDraftContent(text.slice(0, 1500));
+          }
+          setNotesModalOpen(true);
+          showToast(`Fail ${file.name} berjaya diimport.`);
+        } catch {
+          showToast('Fail tidak sah atau gagal dibaca.');
+        }
+      });
+    }
+
+    return () => {
+      cleanupSW();
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.removeEventListener('message', handleSwMessage);
+      }
+    };
+  }, []);
+
+  const handleExportBackup = async () => {
+    try {
+      const notes = await listOfflineNotes();
+      const backupPayload = {
+        app: 'Intipati',
+        version: 1,
+        exportedAt: new Date().toISOString(),
+        history,
+        notes,
+      };
+      const blob = new Blob([JSON.stringify(backupPayload, null, 2)], {
+        type: 'application/json',
+      });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `intipati-sandaran-${getLocalIsoDate(0)}.intipati`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      showToast('Fail sandaran .intipati dimuat turun.');
+    } catch {
+      showToast('Gagal mengeksport fail sandaran.');
+    }
+  };
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', darkMode);
@@ -260,6 +437,8 @@ export default function App() {
     } catch {
       // Abaikan ralat storan
     }
+    requestBackgroundSync('profile_saved', record).catch(() => undefined);
+    postWidgetSummary(record.label, record.sublabel);
     showToast('Hasil berjaya disimpan pada peranti.');
   };
 
@@ -384,6 +563,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-cream dark:bg-slate-950 text-charcoal dark:text-slate-100 transition-colors">
+      <SplashScreen />
       {/* Bar Atas Minimalis */}
       <header className="no-print sticky top-0 z-30 h-14 bg-cream/85 dark:bg-slate-950/85 backdrop-blur-md border-b border-slate-200/70 dark:border-slate-800/80 pt-safe">
         <div className="max-w-3xl mx-auto px-4 h-full flex items-center justify-between gap-3">
@@ -392,15 +572,19 @@ export default function App() {
             onClick={() => navigate('home')}
             className="flex items-center gap-2 text-left group"
           >
-            <span className="w-8 h-8 rounded-xl bg-gradient-to-br from-lavender-500 to-indigo-400 text-white flex items-center justify-center shadow-sm">
-              <Sparkles className="w-4 h-4" />
-            </span>
+            <img
+              src="/pwa-192x192.png"
+              alt="Ikon Intipati"
+              referrerPolicy="no-referrer"
+              className="w-8 h-8 rounded-xl object-cover shadow-sm border border-lavender-200/80 dark:border-slate-700 bg-[#F6F4F9]"
+            />
             <span className="text-base font-extrabold tracking-tight text-slate-900 dark:text-white group-hover:text-lavender-600 dark:group-hover:text-lavender-300 transition-colors">
               Intipati
             </span>
           </button>
 
           <div className="flex items-center gap-1.5">
+            <PWAInstallButton variant="compact" />
             <button
               type="button"
               onClick={() => setDarkMode((prev) => !prev)}
@@ -433,6 +617,11 @@ export default function App() {
         onClose={() => setDrawerOpen(false)}
         onNavigate={navigate}
         onToggleDark={() => setDarkMode((prev) => !prev)}
+        onOpenNotes={() => {
+          setNoteDraftTitle('');
+          setNoteDraftContent('');
+          setNotesModalOpen(true);
+        }}
       />
 
       {/* Kandungan Utama */}
@@ -551,6 +740,28 @@ export default function App() {
           </p>
         </footer>
       </main>
+
+      {/* Panel Nota & Data Luar Talian (note_taking / share_target / file_handlers) */}
+      <OfflineNotesModal
+        open={notesModalOpen}
+        initialTitle={noteDraftTitle}
+        initialContent={noteDraftContent}
+        onClose={() => setNotesModalOpen(false)}
+        onToast={showToast}
+        onExportBackup={handleExportBackup}
+      />
+
+      {/* Penunjuk Mod Luar Talian */}
+      {!isOnline && (
+        <div
+          role="status"
+          aria-live="polite"
+          className="no-print fixed bottom-4 left-4 z-40 flex items-center gap-2 rounded-2xl bg-amber-600 text-white px-3.5 py-2 text-[11px] font-semibold shadow-lg"
+        >
+          <span className="h-2 w-2 rounded-full bg-white animate-pulse" />
+          Mod Luar Talian — Menggunakan data JSON &amp; IndexedDB tempatan
+        </div>
+      )}
 
       {/* Pemberitahuan Ringkas (Toast) */}
       {toast && (

@@ -1,0 +1,11 @@
+{
+  "title": "Intipati",
+  "subtitle": "Ringkasan Harian Luar Talian",
+  "iconUrl": "/pwa-192x192.png",
+  "headline": "Semakan Profil, Weton & Matrix Destiny",
+  "summary": "Sedia digunakan tanpa internet dengan data JSON dan simpanan IndexedDB tempatan.",
+  "offlineStatus": "Mod Luar Talian Aktif",
+  "updatedAt": "Sedia pada peranti",
+  "launchUrl": "/?source=widget",
+  "noteUrl": "/?action=new-note&source=widget"
+}
