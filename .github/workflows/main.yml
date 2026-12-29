@@ -79,9 +79,7 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq imagemagick
 
-          mkdir -p "$GITHUB_WORKSPACE/twa-project/app/src/main/java/org/intipati/app" \
-                   "$GITHUB_WORKSPACE/twa-project/app/src/main/res/values" \
-                   "$GITHUB_WORKSPACE/twa-project/app/src/main/res/drawable"
+          mkdir -p "$GITHUB_WORKSPACE/twa-project/app/src/main/java/org/intipati/app" "$GITHUB_WORKSPACE/twa-project/app/src/main/res/values" "$GITHUB_WORKSPACE/twa-project/app/src/main/res/drawable"
           cd "$GITHUB_WORKSPACE/twa-project"
           export ANDROID_HOME="$HOME/android-sdk"
           printf "sdk.dir=%s\n" "$ANDROID_HOME" > local.properties
@@ -129,50 +127,27 @@ jobs:
 
           printf "<resources>\n    <string name=\"app_name\">Intipati</string>\n</resources>\n" > app/src/main/res/values/strings.xml
 
-          # 1. Sediakan Splash Screen menggunakan 1798513428141.jpg
-          SPLASH_SRC="$GITHUB_WORKSPACE/1798513428141.jpg"
-          if [ -f "$SPLASH_SRC" ]; then
-            echo "Menjana splash screen daripada $SPLASH_SRC..."
-            convert "$SPLASH_SRC" -resize 512x512 -gravity center -background "#FAF9F6" -extent 512x512 app/src/main/res/drawable/splash_logo.png
-          else
-            echo "Amaran: $SPLASH_SRC tidak dijumpai, menjana splash sementara..."
-            convert -size 512x512 xc:"#A78BFA" -gravity center -fill "#FFFFFF" -pointsize 280 -annotate 0 "I" app/src/main/res/drawable/splash_logo.png
+          # Sediakan ikon aplikasi daripada favicon.ico (fallback ke fail ikon sedia ada jika tiada)
+          ICON_SRC="$GITHUB_WORKSPACE/favicon.ico"
+          if [ ! -f "$ICON_SRC" ]; then
+            for candidate in "$GITHUB_WORKSPACE/Kanvas_Lukis_Baharu.png" "$GITHUB_WORKSPACE/icon.png" "$GITHUB_WORKSPACE/pwa-512x512.png"; do
+              if [ -f "$candidate" ]; then
+                ICON_SRC="$candidate"
+                break
+              fi
+            done
           fi
 
-          # 2. Cipta styles.xml dan launch_screen.xml untuk Splash Screen
-          cat <<EOF > app/src/main/res/values/styles.xml
-          <resources>
-              <style name="SplashTheme" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
-                  <item name="android:windowBackground">@drawable/launch_screen</item>
-                  <item name="android:statusBarColor">#FAF9F6</item>
-                  <item name="android:navigationBarColor">#FAF9F6</item>
-              </style>
-          </resources>
-          EOF
+          if [ ! -f "$ICON_SRC" ]; then
+            echo "Tiada fail favicon.ico atau ikon dijumpai. Menjana ikon sementara..."
+            ICON_SRC="$GITHUB_WORKSPACE/intipati_default_icon.png"
+            convert -size 512x512 xc:"#A78BFA" -gravity center -fill "#FFFFFF" -pointsize 280 -annotate 0 "I" "$ICON_SRC"
+          fi
 
-          cat <<EOF > app/src/main/res/drawable/launch_screen.xml
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-              <item android:drawable="#FAF9F6" />
-              <item>
-                  <bitmap
-                      android:gravity="center"
-                      android:src="@drawable/splash_logo" />
-              </item>
-          </layer-list>
-          EOF
-
-          # 3. Sediakan Ikon Aplikasi menggunakan favicon.ico (fallback kepada 1798513428141.jpg)
-          ICON_SRC="$GITHUB_WORKSPACE/favicon.ico"
-          ICON_PNG="$GITHUB_WORKSPACE/intipati_icon_base.png"
-          if [ -f "$ICON_SRC" ]; then
-            echo "Menukar $ICON_SRC kepada PNG resolusi tinggi..."
-            # Ambil lapisan terbesar dalam favicon.ico menggunakan [0] atau -flatten
-            convert "$ICON_SRC" -background none -flatten -resize 512x512 "$ICON_PNG" || cp "app/src/main/res/drawable/splash_logo.png" "$ICON_PNG"
-          elif [ -f "$SPLASH_SRC" ]; then
-            echo "favicon.ico tidak dijumpai, menggunakan $SPLASH_SRC sebagai ikon..."
-            cp "app/src/main/res/drawable/splash_logo.png" "$ICON_PNG"
-          else
-            cp "app/src/main/res/drawable/splash_logo.png" "$ICON_PNG"
+          # Tukar favicon.ico kepada PNG resolusi tinggi dahulu untuk elak isu multi-frame .ico
+          if [[ "$ICON_SRC" == *.ico ]]; then
+            convert "${ICON_SRC}[0]" -alpha on "$GITHUB_WORKSPACE/icon_resolved.png" || convert "$ICON_SRC" -flatten "$GITHUB_WORKSPACE/icon_resolved.png"
+            ICON_SRC="$GITHUB_WORKSPACE/icon_resolved.png"
           fi
 
           declare -A SIZES=(
@@ -187,9 +162,19 @@ jobs:
             sz=${SIZES[$folder]}
             dir="app/src/main/res/$folder"
             mkdir -p "$dir"
-            convert "$ICON_PNG" -resize "${sz}x${sz}!" "$dir/ic_launcher.png"
+            convert "$ICON_SRC" -resize "${sz}x${sz}!" "$dir/ic_launcher.png"
             cp "$dir/ic_launcher.png" "$dir/ic_launcher_round.png"
           done
+
+          # Sediakan Splash Screen daripada 1798513428141.jpg
+          SPLASH_SRC="$GITHUB_WORKSPACE/1798513428141.jpg"
+          if [ -f "$SPLASH_SRC" ]; then
+            cp "$SPLASH_SRC" app/src/main/res/drawable/splash_screen.jpg
+            HAS_SPLASH="true"
+          else
+            echo "Amaran: Fail $SPLASH_SRC tidak dijumpai! Menggunakan warna latar sahaja untuk splash screen."
+            HAS_SPLASH="false"
+          fi
 
           cat <<EOF > app/src/main/AndroidManifest.xml
           <manifest xmlns:android="http://schemas.android.com/apk/res/android">
@@ -202,16 +187,65 @@ jobs:
                   android:label="@string/app_name"
                   android:supportsRtl="true"
                   android:usesCleartextTraffic="true"
-                  android:theme="@style/SplashTheme">
-                  <activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden">
+                  android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+                  <activity android:name=".SplashActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden">
                       <intent-filter>
                           <action android:name="android.intent.action.MAIN" />
                           <category android:name="android.intent.category.LAUNCHER" />
                       </intent-filter>
                   </activity>
+                  <activity android:name=".MainActivity" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
               </application>
           </manifest>
           EOF
+
+          if [ "$HAS_SPLASH" = "true" ]; then
+            cat <<EOF > app/src/main/java/org/intipati/app/SplashActivity.java
+          package org.intipati.app;
+
+          import android.app.Activity;
+          import android.content.Intent;
+          import android.graphics.Color;
+          import android.os.Bundle;
+          import android.os.Handler;
+          import android.os.Looper;
+          import android.widget.ImageView;
+
+          public class SplashActivity extends Activity {
+              @Override
+              protected void onCreate(Bundle savedInstanceState) {
+                  super.onCreate(savedInstanceState);
+                  ImageView imageView = new ImageView(this);
+                  imageView.setBackgroundColor(Color.parseColor("#FAF9F6"));
+                  imageView.setScaleType(ImageView.ScaleType.CENTER_CROP);
+                  imageView.setImageResource(R.drawable.splash_screen);
+                  setContentView(imageView);
+
+                  new Handler(Looper.getMainLooper()).postDelayed(() -> {
+                      startActivity(new Intent(SplashActivity.this, MainActivity.class));
+                      finish();
+                  }, 2000);
+              }
+          }
+          EOF
+          else
+            cat <<EOF > app/src/main/java/org/intipati/app/SplashActivity.java
+          package org.intipati.app;
+
+          import android.app.Activity;
+          import android.content.Intent;
+          import android.os.Bundle;
+
+          public class SplashActivity extends Activity {
+              @Override
+              protected void onCreate(Bundle savedInstanceState) {
+                  super.onCreate(savedInstanceState);
+                  startActivity(new Intent(SplashActivity.this, MainActivity.class));
+                  finish();
+              }
+          }
+          EOF
+          fi
 
           cat <<EOF > app/src/main/java/org/intipati/app/MainActivity.java
           package org.intipati.app;
@@ -225,12 +259,10 @@ jobs:
           import android.webkit.WebViewClient;
 
           public class MainActivity extends Activity {
-              private WebView webView;
-
               @Override
               protected void onCreate(Bundle savedInstanceState) {
                   super.onCreate(savedInstanceState);
-                  webView = new WebView(this);
+                  WebView webView = new WebView(this);
                   webView.setBackgroundColor(Color.parseColor("#FAF9F6"));
                   WebSettings settings = webView.getSettings();
                   settings.setJavaScriptEnabled(true);
@@ -240,24 +272,9 @@ jobs:
                   settings.setUseWideViewPort(true);
                   settings.setMixedContentMode(WebSettings.MIXED_CONTENT_ALWAYS_ALLOW);
                   webView.setWebChromeClient(new WebChromeClient());
-                  webView.setWebViewClient(new WebViewClient() {
-                      @Override
-                      public void onPageFinished(WebView view, String url) {
-                          super.onPageFinished(view, url);
-                          view.setBackgroundColor(Color.WHITE);
-                      }
-                  });
+                  webView.setWebViewClient(new WebViewClient());
                   setContentView(webView);
                   webView.loadUrl("https://intipati.ai.studio/");
-              }
-
-              @Override
-              public void onBackPressed() {
-                  if (webView != null && webView.canGoBack()) {
-                      webView.goBack();
-                  } else {
-                      super.onBackPressed();
-                  }
               }
           }
           EOF
