@@ -265,5 +265,9 @@
       "auth": false,
       "update": 86400
     }
+  ],
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
   ]
 }
